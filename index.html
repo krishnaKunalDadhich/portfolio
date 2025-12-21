@@ -33,45 +33,174 @@
       background: #00bcd4;
       color: white;
     }
+    html {
+  scroll-behavior: smooth;
+}
+/* Nav underline animation */
+.nav-link {
+  position: relative;
+  color: #d1d5db;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 2px;
+  background-color: #22d3ee;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #22d3ee;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Mobile links */
+.mobile-link {
+  display: block;
+  color: #d1d5db;
+  font-size: 1rem;
+  padding: 0.5rem 0;
+}
+
+.mobile-link:hover {
+  color: #22d3ee;
+}
+/* ===== Hero Animations ===== */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.animate-gradient {
+  background-size: 300% 300%;
+  animation: gradientMove 6s ease infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes scrollBounce {
+  0%, 100% { transform: translateY(0); opacity: 0.6; }
+  50% { transform: translateY(8px); opacity: 1; }
+}
+
+.scroll-indicator {
+  animation: scrollBounce 1.6s infinite;
+}
+
   </style>
 </head>
 
 <body class="bg-[#0f172a] text-white font-sans">
 
   <!-- Navbar -->
-  <header class="fixed top-0 w-full bg-[#0f172a] z-40 shadow-md">
-    <nav class="container mx-auto flex justify-between items-center px-6 py-4">
-      <h1 class="text-xl font-bold text-cyan-400">Krishna Kunal Dadhich</h1>
-      <div class="hidden md:flex space-x-6 text-sm">
-        <a href="#about" class="hover:text-cyan-400">About</a>
-        <a href="#skills" class="hover:text-cyan-400">Skills</a>
-        <a href="#projects" class="hover:text-cyan-400">Projects</a>
-        <a href="#timeline" class="hover:text-cyan-400">Journey</a>
-        <a href="#contact" class="hover:text-cyan-400">Contact</a>
-      </div>
-      <div class="md:hidden">
-        <button id="hamburger" class="text-cyan-400 text-2xl">☰</button>
-      </div>
-    </nav>
-    <div id="mobileMenu" class="hidden flex-col items-center md:hidden bg-[#0f172a] py-4 space-y-4">
-      <a href="#about" class="hover:text-cyan-400 py-2">About</a>
-      <a href="#skills" class="hover:text-cyan-400 py-2">Skills</a>
-      <a href="#projects" class="hover:text-cyan-400 py-2">Projects</a>
-      <a href="#timeline" class="hover:text-cyan-400 py-2">Journey</a>
-      <a href="#contact" class="hover:text-cyan-400 py-2">Contact</a>
-    </div>
-  </header>
+  <header class="fixed top-0 w-full z-50 bg-[#020617]/80 backdrop-blur border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
 
-  <!-- Hero Section -->
-  <!-- Hero Section -->
-<section id="hero" class="min-h-screen flex items-center justify-center text-center relative overflow-hidden bg-[#0f172a] pt-24 px-4 md:pt-36">
-  <div class="z-10 max-w-3xl w-full" data-aos="fade-up">
-    <h1 class="text-4xl sm:text-4xl md:text-6xl font-extrabold leading-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500">
-      Hi, I'm Krishna Kunal Dadhich
+    <!-- Logo / Name -->
+    <a href="#home" class="text-xl font-semibold text-cyan-400 tracking-wide">
+      Krishna Kunal Dadhich
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
+
+      <a href="#about" class="nav-link">About</a>
+      <a href="#education" class="nav-link">Education</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#projects" class="nav-link">Projects</a>
+      <a href="#experience" class="nav-link">Experience</a>
+      <a href="#certificates" class="nav-link">Certificates</a>
+      <!-- <a href="#journey" class="nav-link">Journey</a> -->
+      <a href="#contact"
+         class="px-4 py-2 rounded-full border border-cyan-400
+                text-cyan-400 hover:bg-cyan-400 hover:text-[#020617]
+                transition">
+        Contact
+      </a>
+
+    </nav>
+
+    <!-- Mobile Menu Button -->
+    <button id="menuBtn"
+        class="md:hidden text-cyan-400 text-2xl focus:outline-none z-50 relative">
+
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobileMenu"
+     class="hidden md:hidden fixed top-[72px] left-0 w-full
+            bg-[#020617]/95 border-t border-white/10
+            px-6 py-6 space-y-4 z-40">
+
+
+    <a href="#about" class="mobile-link">About</a>
+    <a href="#education" class="mobile-link">Education</a>
+    <a href="#skills" class="mobile-link">Skills</a>
+    <a href="#projects" class="mobile-link">Projects</a>
+    <a href="#experience" class="mobile-link">Experience</a>
+    <a href="#certificates" class="mobile-link">Certificates</a>
+    <!-- <a href="#journey" class="mobile-link">Journey</a> -->
+    <a href="#contact"
+       class="block text-center px-4 py-2 rounded-full
+              bg-cyan-400 text-[#020617] font-semibold">
+      Contact
+    </a>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section id="hero"
+  class="relative min-h-screen flex items-center justify-center text-center
+         overflow-hidden bg-[#0f172a] pt-24 md:pt-36 px-4">
+
+  <!-- Animated Background Glow -->
+  <div class="absolute inset-0 -z-10">
+    <div class="absolute top-1/3 left-1/4 w-72 h-72 bg-cyan-400/20 rounded-full blur-3xl"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl"></div>
+  </div>
+
+  <!-- Content -->
+  <div class="max-w-4xl w-full z-10" data-aos="fade-up">
+
+    <!-- Heading -->
+    <h1
+      class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight
+             text-transparent bg-clip-text
+             bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500
+             animate-gradient">
+      Hi, I’m Krishna Kunal Dadhich
     </h1>
-    <p class="mt-4 text-lg md:text-xl text-gray-400">
-      Aspiring Software Engineer • IoT & AI Developer • Frontend Enthusiast
-    </p>
+
+    <!-- Subtitle -->
+    <p class="mt-6 text-lg md:text-xl text-gray-400 max-w-2xl mx-auto"
+   data-aos="fade-up" data-aos-delay="200">
+
+  Aspiring Software Engineer •
+  <span id="typingText"
+      class="text-cyan-400 font-semibold after:content-['|']
+             after:ml-1 after:animate-pulse"></span>
+
+</p>
+
 
     <!-- CTA Buttons -->
     <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
@@ -89,7 +218,7 @@
       </a>
     </div>
   </div>
-
+  
   <!-- Background SVG Blob -->
   <div class="absolute top-[-50px] right-[-50px] opacity-20 w-[500px] h-[500px] -z-0">
     <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
@@ -97,25 +226,258 @@
     </svg>
   </div>
 </section>
-
-
-  <!-- About -->
-  <section id="about" class="py-20 bg-[#1e293b] text-white">
+<!-- About -->
+  <section id="about" class="py-20 bg-[#0f172a] text-white">
     <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-10" data-aos="fade-up">
       <div class="flex-shrink-0">
-        <img src="/krishna photo 102kb.jpg" alt="Krishna Kunal Dadhich Avatar" class="rounded-full w-44 h-44 object-cover shadow-lg">
+        <img src="kk.png" alt="Krishna Kunal Dadhich Avatar" class="rounded-full w-44 h-44 object-cover shadow-lg">
 
       </div>
       <div>
-        <h2 class="text-3xl font-bold text-cyan-400 mb-4">About Me</h2>
-        <p class="text-gray-300 leading-relaxed max-w-2xl">
-          I'm <span class="text-cyan-300 font-medium">Krishna Kunal Dadhich</span>, a passionate and curious tech enthusiast who loves solving real-world problems using
-          <span class="text-cyan-300 font-medium">AI</span>, <span class="text-cyan-300 font-medium">IoT</span>, and <span class="text-cyan-300 font-medium">modern web technologies</span>.
-          Currently pursuing my B.Tech in CSE, I'm building innovative projects and preparing for high-impact tech roles.
-        </p>
+        <h2 class="text-3xl font-bold text-cyan-400 mb-4" style="text-align: center;">About Me</h2>
+        <!-- Description -->
+      <p class="text-lg leading-relaxed text-gray-400 mb-6">
+        I’m <span class="text-white font-semibold">Krishna Kunal Dadhich</span>,
+        a Computer Science & Engineering student who loves building
+        <span class="text-cyan-400">clean, meaningful tech solutions</span>.
+        I enjoy turning ideas into real products using code, creativity,
+        and problem-solving.
+      </p>
+
+      <p class="text-lg leading-relaxed text-gray-400 mb-8">
+        Currently, I’m focused on strengthening my foundations in
+        <span class="text-white">Data Structures & Algorithms</span>,
+        while actively exploring
+        <span class="text-white">Frontend Development, AI, and IoT</span>.
+        My goal is to grow into a top-tier software engineer who builds
+        impactful and scalable systems.
+      </p>
+
+      <!-- Highlights -->
+      <div class="grid sm:grid-cols-2 gap-4">
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
+                    hover:border-cyan-400/40 transition"
+             data-aos="zoom-in" data-aos-delay="100">
+          <h4 class="font-semibold text-white mb-1">🎯 Career Goal</h4>
+          <p class="text-sm text-gray-400">
+            Become a top 1% software engineer and work on impactful products
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
+                    hover:border-purple-400/40 transition"
+             data-aos="zoom-in" data-aos-delay="200">
+          <h4 class="font-semibold text-white mb-1">💻 Core Interests</h4>
+          <p class="text-sm text-gray-400">
+            Frontend Development, AI/ML, IoT & Problem Solving
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
+                    hover:border-cyan-400/40 transition"
+             data-aos="zoom-in" data-aos-delay="300">
+          <h4 class="font-semibold text-white mb-1">🚀 Current Focus</h4>
+          <p class="text-sm text-gray-400">
+            DSA, projects, internships & real-world learning
+          </p>
+        </div>
+
+        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
+                    hover:border-purple-400/40 transition"
+             data-aos="zoom-in" data-aos-delay="400">
+          <h4 class="font-semibold text-white mb-1">🤝 Work Style</h4>
+          <p class="text-sm text-gray-400">
+            Curious, consistent, collaborative, and growth-oriented
+          </p>
+        </div>
       </div>
     </div>
   </section>
+<!-- Education -->
+<section id="education" class="py-20 bg-[#0f172a] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-12 text-center">
+      Education
+    </h2>
+
+    <div class="relative max-w-7xl mx-auto border-l-4 border-cyan-400 pl-10 space-y-12">
+
+
+
+      <!-- ================= COLLEGE ================= -->
+      <div class="relative">
+        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
+
+        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
+          <!-- Header -->
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            
+            <div class="flex items-center gap-4">
+              <img src="jiet.jpeg" alt="JIET University"
+                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
+              <div>
+                <h3 class="text-lg sm:text-xl font-semibold text-cyan-300">
+                  B.Tech – Computer Science & Engineering
+                </h3>
+                <p class="text-sm text-gray-400">Jodhpur Institute of Engineering & Technology, Jodhpur</p>
+              </div>
+            </div>
+            <span class="text-sm text-gray-400">2024 – 2028</span>
+          </div>
+
+          <!-- Intro -->
+          <p class="text-gray-300 text-sm mt-4 leading-relaxed">
+            Pursuing B.Tech in <span class="text-cyan-300">Computer Science & Engineering</span>
+            with a strong focus on programming fundamentals, software development,
+            and emerging technologies.
+          </p>
+
+          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
+            <li>Core subjects: C++, Python, Data Structures, OOPs</li>
+            <li>Hands-on experience with Web Development & AI/IoT projects</li>
+            <li>Participated in hackathons, ideathons, and technical events</li>
+            <li>Actively building real-world projects & portfolios</li>
+          </ul>
+
+          <!-- CGPA -->
+          <div class="mt-4">
+            <p class="text-sm text-gray-300 mb-1">CGPA: <span class="text-cyan-300">9.48 / 10</span></p>
+            <div class="w-full bg-gray-700 rounded-full h-2">
+              <div class="bg-cyan-400 h-2 rounded-full" style="width:94.8%"></div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <!-- <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">C++</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Python</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">DSA</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Web Dev</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">AI & IoT</span>
+          </div> -->
+
+          <!-- Documents -->
+          <!-- <div class="mt-5 flex flex-wrap gap-3">
+            <a href="/documents/college-marksheet.pdf" target="_blank"
+               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📄 Marksheet
+            </a>
+            <a href="/documents/college-id.pdf" target="_blank"
+               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              🎓 ID Proof
+            </a>
+          </div> -->
+        </div>
+      </div>
+
+      <!-- ================= CLASS 12 ================= -->
+      <div class="relative">
+        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
+
+        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
+          <div class="flex items-center justify-between flex-wrap gap-4">
+            <div class="flex items-center gap-4">
+              <img src="mggs-logo.jpeg" alt="RBSE"
+                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
+              <div>
+                <h3 class="text-lg font-semibold text-cyan-300">
+                  Senior Secondary (Class XII – Science)
+                </h3>
+                <p class="text-sm text-gray-400">RBSE Board · Mahatma Gandhi Government School, Chainpura, Jodhpur</p>
+              </div>
+            </div>
+            <span class="text-sm text-gray-400">2023 – 2024</span>
+          </div>
+
+          <p class="text-gray-300 text-sm mt-4">
+            Completed higher secondary education with a focus on
+            <span class="text-cyan-300">Physics, Chemistry, and Mathematics</span>.
+          </p>
+
+          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
+            <li>Built strong analytical and problem-solving skills</li>
+            <li>Developed interest in engineering & technology</li>
+            <li>Prepared for competitive and technical entrance exams</li>
+          </ul>
+
+          <!-- Percentage -->
+          <div class="mt-4">
+            <p class="text-sm text-gray-300 mb-1">Percentage: <span class="text-cyan-300">82%</span></p>
+            <div class="w-full bg-gray-700 rounded-full h-2">
+              <div class="bg-cyan-400 h-2 rounded-full" style="width:82%"></div>
+            </div>
+          </div>
+
+          <!-- Skills -->
+          <!-- <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Physics</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Chemistry</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Mathematics</span>
+          </div> -->
+
+          <!-- Docs -->
+          <!-- <div class="mt-5">
+            <a href="/documents/class12-marksheet.pdf" target="_blank"
+               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📄 Marksheet
+            </a>
+          </div> -->
+        </div>
+      </div>
+
+      <!-- ================= CLASS 10 ================= -->
+      <div class="relative">
+        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
+
+
+        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
+          <div class="flex items-center justify-between flex-wrap gap-4">
+            <div class="flex items-center gap-4">
+              <img src="williams-academy-logo.jpeg" alt="RBSE"
+                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
+              <div>
+                <h3 class="text-lg font-semibold text-cyan-300">
+                  Secondary Education (Class X)
+                </h3>
+                <p class="text-sm text-gray-400">RBSE Board · William's Academy Sr. Sec. School, Jodhpur</p>
+              </div>
+            </div>
+            <span class="text-sm text-gray-400">2021 – 2022</span>
+          </div>
+
+          <p class="text-gray-300 text-sm mt-4">
+            Completed secondary education with a strong academic foundation
+            and discipline.
+          </p>
+
+          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
+            <li>Built fundamentals in mathematics & logical reasoning</li>
+            <li>Developed consistency, discipline, and learning habits</li>
+            <li>Discovered interest in computers and technology</li>
+          </ul>
+
+          <!-- Percentage -->
+          <div class="mt-4">
+            <p class="text-sm text-gray-300 mb-1">Percentage: <span class="text-cyan-300">80.18%</span></p>
+            <div class="w-full bg-gray-700 rounded-full h-2">
+              <div class="bg-cyan-400 h-2 rounded-full" style="width:80.18%"></div>
+            </div>
+          </div>
+
+          <!-- Docs -->
+          <!-- <div class="mt-5">
+            <a href="/documents/class10-marksheet.pdf" target="_blank"
+               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📄 Marksheet -->
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
  <!-- Skills -->
 <section id="skills" class="py-20 bg-[#0f172a] text-white">
@@ -413,7 +775,7 @@
     <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects (Update will be soon)</h2>
     <div class="grid md:grid-cols-2 gap-8">
   <!-- Project - 1 -->
-      <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
         <div class="p-6 text-center">
           <h3 class="text-xl font-semibold text-cyan-300">Project in Progress</h3>
           <p class="text-gray-300 text-sm mt-2">
@@ -421,17 +783,17 @@
           </p>
           <div class="mt-3 text-sm text-cyan-400">
             <span>#ComingSoon</span>
-          </div>
+          </div> -->
           <!-- Progress Info -->
-          <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
+          <!-- <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
             <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 60%;"></div>
           </div>
           <p class="text-xs text-gray-400 mt-1">Progress: 60%</p>
           <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
         </div>
-      </div>
+      </div> -->
   <!-- Project - 2 -->
-      <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+      <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition" style="text-align: center;">
         <div class="p-6 text-center">
           <h3 class="text-xl font-semibold text-cyan-300">Project in Progress</h3>
           <p class="text-gray-300 text-sm mt-2">
@@ -442,60 +804,357 @@
           </div>
           <!-- Progress Info -->
           <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
-            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 10%;"></div>
+            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 90%;"></div>
           </div>
-          <p class="text-xs text-gray-400 mt-1">Progress: 10%</p>
-          <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
-        </div>
+          <p class="text-xs text-gray-400 mt-1">Progress: 90%</p>
       </div>
     </div>
   </div>
 </section>
 
+<!-- Experience -->
+<section id="experience" class="py-20 bg-[#0f172a] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-12 text-center">
+      Experience
+    </h2>
 
-<!-- Timeline -->
+    <!-- Timeline Wrapper -->
+    <div class="relative max-w-7xl mx-auto border-l-4 border-cyan-400 pl-10 space-y-12">
+
+
+      <!-- Experience Item -->
+      <div class="relative mb-12">
+        <!-- Dot -->
+        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
+
+        <!-- Card -->
+        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
+
+          <!-- Header -->
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <!-- Company Logo -->
+              <img src="/pratinik-infotech-logo.png"
+                   alt="Pratinik Infotech Logo"
+                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
+
+              <div>
+                <h3 class="text-xl font-semibold text-cyan-300">
+                  Full Stack Developer Intern
+                </h3>
+                <p class="text-sm text-gray-400">
+                  Pratinik Infotech · Internship · Remote
+                </p>
+              </div>
+            </div>
+
+            <span class="text-sm text-gray-400">
+              Dec 2025 – Present
+            </span>
+          </div>
+
+          <!-- Description -->
+          <p class="text-gray-300 text-sm mt-4 leading-relaxed">
+            Working as a <span class="text-cyan-300">Full Stack Development Intern</span>,
+            contributing to real-time web applications and gaining hands-on experience
+            in modern web technologies.
+          </p>
+
+          <!-- Responsibilities -->
+          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
+            <li>Developed responsive UI using HTML, CSS, JavaScript & Tailwind CSS</li>
+            <li>Worked on frontend–backend integration</li>
+            <li>Collaborated with team on real-world production tasks</li>
+          </ul>
+
+          <!-- Tech Stack -->
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Full-Stack Development</span>
+          </div>
+
+          <!-- Download Buttons
+          <div class="mt-6 flex flex-wrap gap-4">
+            <a href="/documents/offer-letter.pdf" target="_blank"
+               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📄 Offer Letter
+            </a>
+
+            <a href="/documents/experience-letter.pdf" target="_blank"
+               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📜 Experience Letter
+            </a>
+
+            <a href="/documents/internship-certificate.pdf" target="_blank"
+               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              🏅 Completion Certificate
+            </a>
+          </div> -->
+
+        </div>
+      </div>
+      <!-- Experience Item -->
+      <div class="relative mb-12">
+        <!-- Dot -->
+        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
+      <!-- Card -->
+        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
+
+          <!-- Header -->
+          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="flex items-center gap-4">
+              <!-- Company Logo -->
+              <img src="jiet.jpeg"
+                   alt="JIET Universe Logo"
+                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
+
+              <div>
+                <h3 class="text-xl font-semibold text-cyan-300">
+                  Android App Development Trainee
+                </h3>
+                <p class="text-sm text-gray-400">
+                  JIET Universe · Training · On-site
+                </p>
+              </div>
+            </div>
+
+            <span class="text-sm text-gray-400">
+              Summer 2025
+            </span>
+          </div>
+
+          <!-- Description -->
+          <p class="text-gray-300 mt-3 text-sm">
+          Completed in-house summer training focused on
+          <span class="text-cyan-300">Android App Development</span> using
+          <span class="text-cyan-300">Android Studio</span> and
+          <span class="text-cyan-300">Firebase</span>.
+        </p>
+
+        <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
+          <li>Built login & signup system using Firebase Authentication</li>
+          <li>Designed XML-based mobile UI layouts</li>
+          <li>Learned app lifecycle & user input validation</li>
+        </ul>
+
+          <!-- Tech Stack -->
+          <div class="mt-4 flex flex-wrap gap-2 text-xs">
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Android Studio</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Firebase</span>
+            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Java</span>
+          </div>
+
+          <!-- Download Buttons
+          <div class="mt-6 flex flex-wrap gap-4">
+            <a href="/documents/offer-letter.pdf" target="_blank"
+               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📄 Offer Letter
+            </a>
+
+            <a href="/documents/experience-letter.pdf" target="_blank"
+               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              📜 Experience Letter
+            </a>
+
+            <a href="/documents/internship-certificate.pdf" target="_blank"
+               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              🏅 Completion Certificate
+            </a>
+          </div> -->
+          <!-- Experience Card 3
+      <div class="bg-[#1e293b] border border-white/10 rounded-xl p-6 hover:scale-[1.02] transition shadow-lg">
+        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
+          <h3 class="text-xl font-semibold text-cyan-300">
+            Hackathon & Project Experience
+          </h3>
+          <span class="text-sm text-gray-400 mt-2 sm:mt-0">
+            2024 – 2025
+          </span>
+        </div>
+
+        <p class="text-gray-300 mt-3 text-sm">
+          Participated in hackathons and ideathons, working on
+          <span class="text-cyan-300">AI</span>,
+          <span class="text-cyan-300">IoT</span> and
+          <span class="text-cyan-300">Web-based</span> problem-solving projects.
+        </p>
+
+        <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
+          <li>Converted ideas into functional prototypes</li>
+          <li>Worked in team-based development environments</li>
+          <li>Improved presentation & technical communication skills</li>
+        </ul>
+      </div> -->
+
+    </div>
+  </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="certificates" class="py-20 bg-[#0f172a]">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- Section Heading -->
+    <h2 class="text-3xl font-bold text-center text-cyan-400 mb-4">
+      Certifications
+    </h2>
+    <p class="text-center text-gray-400 mb-12">
+      Verified learning & skill development through certified programs
+    </p>
+
+    <!-- Certificates Grid -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+      <!-- Certificate Card -->
+      <div
+        class="bg-[#1e293b]/80 backdrop-blur border border-white/10
+               rounded-2xl p-6 shadow-lg hover:shadow-cyan-400/10
+               transition">
+
+        <div class="flex items-center gap-4 mb-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full
+                      bg-cyan-400/10 text-cyan-400 text-xl">
+            <i class="fas fa-certificate"></i>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-semibold text-white">
+              Android Application Development
+            </h3>
+            <p class="text-sm text-gray-400">
+              Jodhpur Institute of Engineering & Technology, Jodhpur
+            </p>
+          </div>
+        </div>
+
+        <p class="text-sm text-gray-400 mb-4">Hands-on experience in Android fundamentals, UI/UX design, and mobile app development practices.
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Android Studio</span>
+          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Firebase</span>
+          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Java</span>
+        </div>
+
+        <div class="flex gap-3">
+          <button
+            onclick="openCertModal('android_cert.png')"
+            class="flex-1 text-center px-4 py-2 rounded-lg
+                     bg-cyan-400 text-[#020617] font-medium
+                    hover:bg-cyan-300 transition">
+                 View
+            </button>
+
+
+          <a href="android_cert.png" download
+             class="flex-1 text-center px-4 py-2 rounded-lg
+                    border border-cyan-400 text-cyan-400
+                    hover:bg-cyan-400 hover:text-[#020617] transition">
+            Download
+          </a>
+        </div>
+      </div>
+
+      <!-- Certificate Card -->
+      <div
+        class="bg-[#1e293b]/80 backdrop-blur border border-white/10
+               rounded-2xl p-6 shadow-lg hover:shadow-cyan-400/10
+               transition">
+
+        <div class="flex items-center gap-4 mb-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full
+                      bg-cyan-400/10 text-cyan-400 text-xl">
+            <i class="fas fa-certificate"></i>
+          </div>
+
+          <div>
+            <h3 class="text-lg font-semibold text-white">Emotional Intelligence
+            </h3>
+            <p class="text-sm text-gray-400">
+              NPTEL · Indian Institute of Technology Kharagpur
+            </p>
+          </div>
+        </div>
+
+        <p class="text-sm text-gray-400 mb-4">
+          Gained practical knowledge in understanding and managing emotions, improving interpersonal skills, and enhancing emotional awareness. Focused on applying EI in real-life contexts like work, school, and personal development.
+        </p>
+
+        <div class="flex flex-wrap gap-2 mb-5">
+          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Emotional Intelligence</span>
+          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Interpersonal Skills</span>
+        </div>
+
+        <div class="flex gap-3">
+          <button
+            onclick="openCertModal('emotional_intelligence_Certificate.png')"
+            class="flex-1 text-center px-4 py-2 rounded-lg
+                     bg-cyan-400 text-[#020617] font-medium
+                    hover:bg-cyan-300 transition">
+                 View
+            </button>
+
+
+          <a href="emotional_intelligence_Certificate.png" download
+             class="flex-1 text-center px-4 py-2 rounded-lg
+                    border border-cyan-400 text-cyan-400
+                    hover:bg-cyan-400 hover:text-[#020617] transition">
+            Download
+          </a>
+        </div>
+      </div>
+
+      <!-- Duplicate cards for more certificates -->
+      <!-- Just change title, provider, skills, and link -->
+
+    </div>
+  </div>
+</section>
+
+<!-- Timeline
 <section id="timeline" class="py-20 bg-[#0f172a] text-white">
   <div class="container mx-auto px-6" data-aos="fade-up">
     <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">My Journey</h2>
     <div class="relative border-l-4 border-cyan-400 pl-6 space-y-10">
-      <!-- Timeline Items... same -->
 
-      <!-- Timeline Item -->
-      <div>
+      <!Timeline Item -->
+      <!-- <div>
         <span class="text-sm text-cyan-300 font-semibold">2024 – Started CSE</span>
         <h3 class="text-lg font-bold">My Tech Journey Begins</h3>
         <p class="text-gray-400 text-sm mt-1">
           Enrolled in Computer Science, got my first exposure to coding with C++ and Python.
         </p>
-      </div>
+      </div> -->
       <!-- Timeline Item -->
-      <div>
+      <!-- <div>
         <span class="text-sm text-cyan-300 font-semibold">2024 – Ideathon (College Level)</span>
         <h3 class="text-lg font-bold">My Ideation Journey Begins</h3>
         <p class="text-gray-400 text-sm mt-1">
           Participated in my first college ideathon where I explored real-world tech problems and presented solutions through structured ideas and PPTs.
         </p>
-      </div>
+      </div> -->
 
       <!-- Timeline Item -->
-      <div>
+      <!-- <div>
         <span class="text-sm text-cyan-300 font-semibold">2024 – Exploratory Project (Frontend Only)</span>
         <h3 class="text-lg font-bold">📄 Smart Report Card Generator</h3>
         <p class="text-gray-400 text-sm mt-1">
           Built a frontend web app to calculate and generate student report cards based on subject marks. Implemented logic for grading, percentage, and created a downloadable marksheet using HTML, CSS, and JavaScript.
         </p>
-      </div>
+      </div> -->
       <!-- Timeline Item -->
-      <div>
+      <!-- <div>
         <span class="text-sm text-cyan-300 font-semibold">2024 – First Hackathon: Rackon 6.0 </span>
         <h3 class="text-lg font-bold">🚀 From Ideas to Execution  </h3>
         <p class="text-gray-400 text-sm mt-1">
           Participated in my first hackathon (Rackon 6.0), where I built a working prototype of Disaster Management System to solve Public Safety. It was my first hands-on experience turning ideas into live tech solutions.
         </p>
-      </div>
+      </div> -->
 
       <!-- Timeline Item -->
-      <div>
+      <!-- <div>
         <span class="text-sm text-cyan-300 font-semibold">2025 – In-house Summer Training (JIET University)</span>
         <h3 class="text-lg font-bold">📱 My First Android App – Firebase Login </h3>
         <p class="text-gray-400 text-sm mt-1">
@@ -506,10 +1165,10 @@ Built my first working Android application with a login and registration <br>
 - Designed a clean mobile UI using XML layouts. <br>
 - Learned the basics of app lifecycle, UI components, and user input validation.
         </p>
-      </div>
+      </div> -->
 
       <!-- Timeline Item -->
-      <div>
+      <!-- <div>
         <span class="text-sm text-cyan-300 font-semibold">2025 – Portfolio Live</span>
         <h3 class="text-lg font-bold">Public Developer Identity</h3>
         <p class="text-gray-400 text-sm mt-1">
@@ -518,82 +1177,323 @@ Built my first working Android application with a login and registration <br>
       </div>
       </div>
     </div>
-  </section>
+  </section> --> 
 
   <!-- Contact -->
-  <section id="contact" class="py-20 bg-[#1e293b] text-white">
-    <div class="container mx-auto px-6 max-w-2xl" data-aos="fade-up">
-      <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Contact Me</h2>
-      <form action="https://formspree.io/f/mqabrgrv" method="POST" class="space-y-6">
-        <!-- Name, Email, Message -->
-         <!-- Name -->
-      <div>
-        <label class="block mb-2 text-sm">Your Name</label>
-        <input type="text" name="name" required placeholder="Enter your name"
-          class="w-full px-4 py-3 rounded-lg bg-[#0f172a] text-white border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+<section id="contact" class="py-20 bg-[#0f172a] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+
+    <h2 class="text-3xl font-bold text-cyan-400 mb-12 text-center">
+      Contact Me
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+
+      <!-- ================= LEFT: CONTACT INFO ================= -->
+      <div class="rounded-2xl p-8 shadow-xl
+bg-[#1e293b]/80 backdrop-blur
+border border-white/10">
+
+
+        <h3 class="text-2xl font-semibold text-cyan-300 mb-3">
+          Contact Info
+        </h3>
+        <p class="text-sm text-gray-400 mb-8">
+          Feel free to reach out for internships, collaborations, or any tech discussion.
+        </p>
+
+        <!-- Info -->
+        <div class="space-y-6 text-sm">
+
+          <!-- Location -->
+          <div class="flex items-start gap-4">
+            <div class="bg-cyan-400/10 text-cyan-400 p-3 rounded-full">
+              <i class="fas fa-location-dot"></i>
+            </div>
+            <div>
+              <h4 class="font-semibold">Location</h4>
+              <p class="text-gray-400">Rajasthan, India</p>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <div class="flex items-start gap-4">
+            <div class="bg-cyan-400/10 text-cyan-400 p-3 rounded-full">
+              <i class="fas fa-phone"></i>
+            </div>
+            <div>
+              <h4 class="font-semibold">Phone</h4>
+              <p class="text-gray-400">+91 80055 12882</p>
+            </div>
+          </div>
+
+          <!-- Email -->
+          <div class="flex items-start gap-4">
+            <div class="bg-cyan-400/10 text-cyan-400 p-3 rounded-full">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <div>
+              <h4 class="font-semibold">Email</h4>
+              <p class="text-gray-400">krishnakunaldadhich@gmail.com</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Socials -->
+        <div class="mt-10">
+          <h4 class="font-semibold mb-4">Connect with me</h4>
+
+          <div class="flex gap-4 text-lg">
+            <a href="https://linkedin.com/in/krishnakunaldadhich" target="_blank"
+               class="w-10 h-10 flex items-center justify-center rounded-full
+                      bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+
+            <a href="https://github.com/krishnaKunalDadhich" target="_blank"
+               class="w-10 h-10 flex items-center justify-center rounded-full
+                      bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="mailto:krishnakunaldadhich@gmail.com"
+   class="w-10 h-10 flex items-center justify-center rounded-full
+          bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition"
+   title="Email Me">
+  <i class="fas fa-envelope"></i>
+</a>
+
+            <a href="https://instagram.com/krishnakunaldadhich/" target="_blank"
+               class="w-10 h-10 flex items-center justify-center rounded-full
+                      bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition">
+              <i class="fab fa-instagram"></i>
+            </a>
+
+            <!-- WhatsApp -->
+            <a href="https://wa.me/918005512882" target="_blank"
+               class="w-10 h-10 flex items-center justify-center rounded-full
+                      bg-white/10 hover:bg-cyan-400 hover:text-white transition">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
       </div>
 
-      <!-- Email -->
-      <div>
-        <label class="block mb-2 text-sm">Your Email</label>
-        <input type="email" name="email" required placeholder="you@example.com"
-          class="w-full px-4 py-3 rounded-lg bg-[#0f172a] text-white border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+      <!-- ================= RIGHT: CONTACT FORM ================= -->
+      <div
+        class="rounded-2xl p-8 shadow-xl
+               bg-[#1e293b]/80 backdrop-blur
+               border border-white/10">
+
+        <h3 class="text-2xl font-semibold text-cyan-300 mb-2">
+          Get In Touch
+        </h3>
+        <p class="text-sm text-gray-400 mb-6">
+          Drop a message and I’ll get back to you soon.
+        </p>
+
+        <form action="https://formspree.io/f/mqabrgrv" method="POST" class="space-y-5">
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="text" name="name" required placeholder="Your Name"
+              class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
+                     border border-white/10 text-white
+                     focus:outline-none focus:ring-2 focus:ring-cyan-400">
+
+            <input type="email" name="email" required placeholder="Your Email"
+              class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
+                     border border-white/10 text-white
+                     focus:outline-none focus:ring-2 focus:ring-cyan-400">
+          </div>
+
+          <input type="text" name="subject" placeholder="Subject"
+            class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
+                   border border-white/10 text-white
+                   focus:outline-none focus:ring-2 focus:ring-cyan-400">
+
+          <textarea name="message" rows="5" required placeholder="Your Message"
+            class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
+                   border border-white/10 text-white
+                   focus:outline-none focus:ring-2 focus:ring-cyan-400"></textarea>
+
+          <button type="submit"
+            class="bg-cyan-400 text-[#0f172a] font-semibold
+                   px-8 py-3 rounded-full
+                   hover:bg-cyan-300 transition">
+            Send Message
+          </button>
+
+        </form>
       </div>
 
-      <!-- Message -->
-      <div>
-        <label class="block mb-2 text-sm">Your Message</label>
-        <textarea name="message" rows="5" required placeholder="Let's connect!"
-          class="w-full px-4 py-3 rounded-lg bg-[#0f172a] text-white border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400"></textarea>
-      </div>
-
-      <!-- Submit Button -->
-      <div class="text-center">
-        <button type="submit"
-          class="bg-cyan-400 text-[#0f172a] font-semibold px-6 py-3 rounded-full hover:bg-cyan-300 transition">
-          Send Message
-        </button>
-      </div>
-        <!-- Submit button -->
-      </form>
     </div>
-  </section>
+  </div>
+</section>
+
 
   <!-- Footer -->
-  <footer class="bg-[#0f172a] text-white py-6 text-center text-sm">
-    <div class="flex justify-center space-x-4 mb-2">
-      <a href="https://github.com/krishnaKunalDadhich" target="_blank" aria-label="GitHub" class="hover:text-cyan-400">
-        <i class="fab fa-github text-xl"></i>
-      </a>
-      <a href="https://linkedin.com/in/krishnakunaldadhich" target="_blank" aria-label="LinkedIn" class="hover:text-cyan-400">
-        <i class="fab fa-linkedin text-xl"></i>
-      </a>
-      <a href="mailto:krishnakunaldadhich@gmail.com" aria-label="Email" class="hover:text-cyan-400">
-        <i class="fas fa-envelope text-xl"></i>
-      </a>
-    </div>
-    <p class="text-gray-400">&copy; 2025 Krishna Kunal Dadhich. All rights reserved.</p>
-  </footer>
+  <footer class="bg-[#020617] border-t border-white/10 py-6 mt-20">
+  <div class="max-w-6xl mx-auto px-6 text-center">
 
-  <!-- External JS -->
-  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-  <script>
+    <p class="text-sm text-gray-400">
+      © <span id="year"></span>
+      <a href="#hero"
+         class="text-cyan-400 hover:underline transition">
+        Krishna Kunal Dadhich
+      </a>.
+      All rights reserved.
+    </p>
+
+    <p class="text-xs text-gray-500 mt-2">
+      Designed & built with passion using modern web technologies.
+    </p>
+
+  </div>
+</footer>
+
+
+  <!-- External Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<link rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+<!-- Main Script -->
+<script>
+  document.addEventListener("DOMContentLoaded", () => {
+
+    /* ================= AOS ================= */
     AOS.init({ once: true });
-    window.addEventListener('load', AOS.refresh);
+    window.addEventListener("load", AOS.refresh);
 
-    const hamburger = document.getElementById('hamburger');
-    const mobileMenu = document.getElementById('mobileMenu');
-    hamburger.addEventListener('click', () => {
-      mobileMenu.classList.toggle('hidden');
-    });
-  </script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <!-- Scroll-to-Top Button -->
+    /* ===== Typing Effect ===== */
+    const words = ["Frontend", "AI", "IoT"];
+    const typingElement = document.getElementById("typingText");
+
+    let wordIndex = 0;
+    let charIndex = 0;
+    let isDeleting = false;
+
+    function typeEffect() {
+      const currentWord = words[wordIndex];
+
+      if (!isDeleting) {
+        typingElement.textContent =
+          currentWord.substring(0, charIndex + 1);
+        charIndex++;
+      } else {
+        typingElement.textContent =
+          currentWord.substring(0, charIndex - 1);
+        charIndex--;
+      }
+
+      if (charIndex === currentWord.length + 1) {
+        isDeleting = true;
+        setTimeout(typeEffect, 1200);
+        return;
+      }
+
+      if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        wordIndex = (wordIndex + 1) % words.length;
+      }
+
+      setTimeout(typeEffect, isDeleting ? 70 : 120);
+    }
+
+    if (typingElement) typeEffect();
+    /* ============ Mobile Menu Toggle ============ */
+    const menuBtn = document.getElementById("menuBtn");
+    const mobileMenu = document.getElementById("mobileMenu");
+
+    if (menuBtn && mobileMenu) {
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      // Close menu when any link is clicked
+      document.querySelectorAll("#mobileMenu a").forEach(link => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+    }
+
+    /* ============ Footer Year ============ */
+    const yearEl = document.getElementById("year");
+    if (yearEl) {
+      yearEl.textContent = new Date().getFullYear();
+    }
+  });
+</script>
+
+<!-- Scroll To Top Button -->
 <button onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
-  class="fixed bottom-5 right-5 bg-cyan-400 text-[#0f172a] p-3 rounded-full shadow-md hover:bg-cyan-300 transition z-50"
+  class="fixed bottom-5 right-5 bg-cyan-400 text-[#0f172a]
+         p-3 rounded-full shadow-md hover:bg-cyan-300
+         transition z-50"
   aria-label="Scroll to top">
   ↑
 </button>
+<!-- Certificate Preview Modal -->
+<div id="certModal"
+     class="fixed inset-0 bg-black/70 backdrop-blur
+            hidden items-center justify-center z-50">
+
+  <div class="bg-[#020617] border border-white/10 rounded-2xl
+              max-w-3xl w-[90%] p-6 relative shadow-xl">
+
+    <!-- Close Button -->
+    <button onclick="closeCertModal()"
+            class="absolute top-4 right-4 text-gray-400
+                   hover:text-cyan-400 text-xl">
+      ✕
+    </button>
+
+    <!-- Certificate Image -->
+    <img id="certImage"
+         src=""
+         alt="Certificate Preview"
+         class="w-full rounded-xl border border-white/10">
+
+    <!-- Download Button -->
+    <div class="text-center mt-6">
+      <a id="certDownload"
+         href=""
+         download
+         class="inline-block px-6 py-3 rounded-full
+                bg-cyan-400 text-[#020617] font-semibold
+                hover:bg-cyan-300 transition">
+        Download Certificate
+      </a>
+    </div>
+
+  </div>
+</div>
+<script>
+  function openCertModal(imageSrc) {
+    const modal = document.getElementById("certModal");
+    const image = document.getElementById("certImage");
+    const download = document.getElementById("certDownload");
+
+    image.src = imageSrc;
+    download.href = imageSrc;
+
+    modal.classList.remove("hidden");
+    modal.classList.add("flex");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeCertModal() {
+    const modal = document.getElementById("certModal");
+    modal.classList.add("hidden");
+    modal.classList.remove("flex");
+    document.body.style.overflow = "auto";
+  }
+
+  // Close on background click
+  document.getElementById("certModal").addEventListener("click", (e) => {
+    if (e.target.id === "certModal") closeCertModal();
+  });
+</script>
 
 </body>
 

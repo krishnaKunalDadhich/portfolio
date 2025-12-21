@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Krishna Kunal Dadhich | Portfolio</title>
+  <meta name="author" content="Krishna Kunal Dadhich" />
+  <meta property="og:title" content="Krishna Kunal Dadhich | Portfolio" />
+  <meta name="description" content="Portfolio of Krishna Kunal Dadhich – aspiring software engineer, frontend developer, and AI & IoT innovator. Explore my projects, skills, and journey." />
+  <meta property="og:image" content="https://krishnakunaldadhich.github.io/portfolio/preview-image.png" />
+  <meta property="og:url" content="https://krishnakunaldadhich.github.io/portfolio/" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- ✅ Correct Favicon -->
+  <link rel="icon" href="favicon1.ico" type="image/x-icon" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  body {
+    font-family: 'Inter', sans-serif;
+  }
+</style>
+
+
+  <!-- CSS & Fonts -->
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    ::selection {
+      background: #00bcd4;
+      color: white;
+    }
+  </style>
+</head>
+
+<body class="bg-[#0f172a] text-white font-sans">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 w-full bg-[#0f172a] z-40 shadow-md">
+    <nav class="container mx-auto flex justify-between items-center px-6 py-4">
+      <h1 class="text-xl font-bold text-cyan-400">Krishna Kunal Dadhich</h1>
+      <div class="hidden md:flex space-x-6 text-sm">
+        <a href="#about" class="hover:text-cyan-400">About</a>
+        <a href="#skills" class="hover:text-cyan-400">Skills</a>
+        <a href="#projects" class="hover:text-cyan-400">Projects</a>
+        <a href="#timeline" class="hover:text-cyan-400">Journey</a>
+        <a href="#contact" class="hover:text-cyan-400">Contact</a>
+      </div>
+      <div class="md:hidden">
+        <button id="hamburger" class="text-cyan-400 text-2xl">☰</button>
+      </div>
+    </nav>
+    <div id="mobileMenu" class="hidden flex-col items-center md:hidden bg-[#0f172a] py-4 space-y-4">
+      <a href="#about" class="hover:text-cyan-400 py-2">About</a>
+      <a href="#skills" class="hover:text-cyan-400 py-2">Skills</a>
+      <a href="#projects" class="hover:text-cyan-400 py-2">Projects</a>
+      <a href="#timeline" class="hover:text-cyan-400 py-2">Journey</a>
+      <a href="#contact" class="hover:text-cyan-400 py-2">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <!-- Hero Section -->
+<section id="hero" class="min-h-screen flex items-center justify-center text-center relative overflow-hidden bg-[#0f172a] pt-24 px-4 md:pt-36">
+  <div class="z-10 max-w-3xl w-full" data-aos="fade-up">
+    <h1 class="text-4xl sm:text-4xl md:text-6xl font-extrabold leading-tight text-transparent bg-clip-text bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500">
+      Hi, I'm Krishna Kunal Dadhich
+    </h1>
+    <p class="mt-4 text-lg md:text-xl text-gray-400">
+      Aspiring Software Engineer • IoT & AI Developer • Frontend Enthusiast
+    </p>
+
+    <!-- CTA Buttons -->
+    <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
+      <a href="#contact"
+         class="w-full sm:w-auto text-center bg-cyan-400 text-[#0f172a] px-6 py-3 rounded-full font-semibold hover:bg-cyan-300 transition duration-300 shadow-lg">
+         Let’s Connect →
+      </a>
+      <a href="https://drive.google.com/file/d/1VWgusnMt1LhlBjtdU-SEQ4Zpq3QLfHr9/view?usp=drive_link" download
+         class="w-full sm:w-auto text-center flex items-center justify-center gap-2 border border-cyan-400 text-cyan-400 px-6 py-3 rounded-full font-semibold hover:bg-cyan-400 hover:text-[#0f172a] transition duration-300 shadow-lg">
+         <i class="fas fa-download"></i> View Resume
+      </a>
+      <a href="mailto:krishnakunaldadhich@gmail.com"
+         class="w-full sm:w-auto text-center flex items-center justify-center gap-2 border border-white/20 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/10 transition duration-300 shadow">
+         <i class="fas fa-briefcase"></i> Hire Me
+      </a>
+    </div>
+  </div>
+
+  <!-- Background SVG Blob -->
+  <div class="absolute top-[-50px] right-[-50px] opacity-20 w-[500px] h-[500px] -z-0">
+    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <path fill="#00bcd4" d="M41.1,-70.5C52.4,-60.5,61.2,-52,69.3,-41.1C77.4,-30.2,84.8,-16.9,81.8,-5C78.8,6.9,65.4,17.5,55.5,27.4C45.5,37.3,39,46.4,30.5,56.4C22,66.4,11,77.3,-0.5,78.1C-12.1,79,-24.1,69.7,-31.4,59.2C-38.7,48.7,-41.4,37,-51.5,26.4C-61.5,15.7,-79,6.1,-80.2,-4.5C-81.3,-15.1,-66.2,-26.8,-54.9,-37.6C-43.5,-48.4,-35.9,-58.2,-25.5,-68.3C-15,-78.3,-2.5,-88.6,9.1,-91.3C20.7,-94,41.4,-89.4,41.1,-70.5Z" transform="translate(100 100)" />
+    </svg>
+  </div>
+</section>
+
+
+  <!-- About -->
+  <section id="about" class="py-20 bg-[#1e293b] text-white">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-10" data-aos="fade-up">
+      <div class="flex-shrink-0">
+        <img src="/krishna photo 102kb.jpg" alt="Krishna Kunal Dadhich Avatar" class="rounded-full w-44 h-44 object-cover shadow-lg">
+
+      </div>
+      <div>
+        <h2 class="text-3xl font-bold text-cyan-400 mb-4">About Me</h2>
+        <p class="text-gray-300 leading-relaxed max-w-2xl">
+          I'm <span class="text-cyan-300 font-medium">Krishna Kunal Dadhich</span>, a passionate and curious tech enthusiast who loves solving real-world problems using
+          <span class="text-cyan-300 font-medium">AI</span>, <span class="text-cyan-300 font-medium">IoT</span>, and <span class="text-cyan-300 font-medium">modern web technologies</span>.
+          Currently pursuing my B.Tech in CSE, I'm building innovative projects and preparing for high-impact tech roles.
+        </p>
+      </div>
+    </div>
+  </section>
+
+ <!-- Skills -->
+<section id="skills" class="py-20 bg-[#0f172a] text-white">
+    <div class="container mx-auto px-6" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">My Skills</h2>
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center px-2 sm:px-0">
+        <!-- Skill Cards -->
+        <!-- Skill Card -->
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">HTML</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">CSS</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy" />
+        <p class="text-sm mt-2">JavaScript</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">Python</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">Firebase</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">C++</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">Tailwind CSS</p>
+      </div>
+
+      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
+        <p class="text-sm mt-2">GitHub</p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Projects -->
+  <!-- <section id="projects" class="py-20 bg-[#1e293b] text-white">
+    <div class="container mx-auto px-6" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
+      <div class="grid md:grid-cols-2 gap-8"> -->
+        <!-- Replace image URLs with better placeholder -->
+         <!-- Project Card -->
+      <!-- Placeholder Project Card -->
+<!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+  <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+    Coming Soon
+  </div>
+  <div class="p-5">
+    <h3 class="text-xl font-semibold text-cyan-300">AI + IoT Based Projects</h3>
+    <p class="text-gray-300 text-sm mt-2">
+      Currently working on real-time dashboards and smart classification tools using AI, IoT, and Firebase.
+    </p>
+    <div class="mt-3 text-sm space-x-2 text-cyan-400">
+      <span>#ESP32</span><span>#ML</span><span>#Firebase</span>
+    </div>
+    <div class="mt-4 text-sm text-gray-500 italic">🚧 Work in Progress</div>
+  </div>
+</div> -->
+
+
+      <!-- Project Card 2 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+  <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+    Coming Soon
+  </div>
+  <div class="p-5">
+    <h3 class="text-xl font-semibold text-cyan-300">AI + IoT Based Projects</h3>
+    <p class="text-gray-300 text-sm mt-2">
+      Currently building real-time smart solutions using AI, IoT, and Firebase.
+    </p>
+    <div class="mt-3 text-sm space-x-2 text-cyan-400">
+      <span>#ESP32</span><span>#ML</span><span>#Firebase</span>
+    </div>
+
+     GitHub Button -->
+    <!-- <div class="mt-4">
+      <a href="https://github.com/krishnaKunalDadhich" target="_blank"
+        class="text-sm underline text-cyan-300 hover:text-white">
+        View My GitHub →
+      </a>
+    </div> --> 
+
+    <!-- Progress Info -->
+    <!-- <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
+      <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 60%;"></div>
+    </div>
+    <p class="text-xs text-gray-400 mt-1">Progress: 60%</p>
+    <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
+  </div>
+</div> -->
+
+        <!-- Project cards remain same structure -->
+      <!-- </div>
+    </div>
+  </section> -->
+  <!-- ------------------------------------------------------------------- -->
+   <!-- Projects -->
+    <!-- <hr>
+<section id="projects" class="py-20 bg-[#1e293b] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-8"> -->
+
+      <!-- Project 1 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+          In Progress
+        </div>
+        <div class="p-5">
+          <h3 class="text-xl font-semibold text-cyan-300">AI-Powered Career Insight Tool</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            A smart application that reads documents and matches them with goals using NLP. Helps users identify best-fit opportunities.
+          </p>
+          <div class="mt-3 text-sm space-x-2 text-cyan-400">
+            <span>#Python</span><span>#Flask</span><span>#NLP</span>
+          </div>
+          <div class="mt-4 text-sm text-gray-400 italic">🔐 Prototype in progress – Private Repo</div>
+        </div>
+      </div> -->
+
+      <!-- Project 2 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+          Building Backend & UI
+        </div>
+        <div class="p-5">
+          <h3 class="text-xl font-semibold text-cyan-300">Real-Time Smart Monitoring Dashboard</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            An IoT-based dashboard that collects and classifies data using sensors, cloud database, and an AI classifier.
+          </p>
+          <div class="mt-3 text-sm space-x-2 text-cyan-400">
+            <span>#ESP32</span><span>#Firebase</span><span>#ML</span>
+          </div>
+          <div class="mt-4 text-sm text-gray-400 italic">💡 Launching Q3 2025</div>
+        </div>
+      </div> -->
+
+      <!-- Project 3 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition md:col-span-2">
+        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+          Concept Finalized
+        </div>
+        <div class="p-5">
+          <h3 class="text-xl font-semibold text-cyan-300">AI EdTech Visualizer</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            A personalized learning dashboard that visualizes data and predicts academic trends using AI models.
+          </p>
+          <div class="mt-3 text-sm space-x-2 text-cyan-400">
+            <span>#AI</span><span>#DataViz</span><span>#Python</span>
+          </div>
+          <div class="mt-4 text-sm text-gray-400 italic">🚧 Currently under research & development</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+ ------------------------------------------------------------------- -->
+   <!-- Projects -->
+    <!-- Projects -->
+<!-- <section id="projects" class="py-20 bg-[#1e293b] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-8"> -->
+
+      <!-- Project 1: Graph-Based Dashboard -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+          Interactive Charts Coming Soon
+        </div>
+        <div class="p-5">
+          <h3 class="text-xl font-semibold text-cyan-300">AI-Powered Dashboard Visualizer</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            A smart dashboard that analyzes user data and visualizes performance metrics using interactive graphs, charts, and ML-driven insights.
+          </p>
+          <div class="mt-3 text-sm space-x-2 text-cyan-400">
+            <span>#Python</span><span>#Chart.js</span><span>#Tailwind</span><span>#ML</span>
+          </div>
+          <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
+            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 45%;"></div>
+          </div>
+          <p class="text-xs text-gray-400 mt-1">Progress: 45% – UI Designing Phase</p>
+        </div>
+      </div> -->
+
+      <!-- Project 2: AI Career Tool (Hidden Name) -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+          ML Engine in Training
+        </div>
+        <div class="p-5">
+          <h3 class="text-xl font-semibold text-cyan-300">AI Career Insight Tool</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            An intelligent application that analyzes professional documents and helps align with matching job profiles using AI/NLP.
+          </p>
+          <div class="mt-3 text-sm space-x-2 text-cyan-400">
+            <span>#Flask</span><span>#NLP</span><span>#Python</span>
+          </div>
+          <div class="mt-4 text-sm text-gray-400 italic">🔐 Private Build – Deploying Soon</div>
+        </div>
+      </div> -->
+
+      <!-- Project 3: IoT Water Quality Monitor (Generic Name) -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition md:col-span-2">
+        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
+          Cloud Connection Setup Pending
+        </div>
+        <div class="p-5">
+          <h3 class="text-xl font-semibold text-cyan-300">Smart Environmental Monitoring System</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            An IoT-based system using sensors and cloud platforms to monitor environmental parameters with real-time AI-based classification and alerts.
+          </p>
+          <div class="mt-3 text-sm space-x-2 text-cyan-400">
+            <span>#ESP32</span><span>#Firebase</span><span>#TDS</span><span>#AI</span>
+          </div>
+          <div class="mt-4 text-sm text-gray-400 italic">📡 Beta Version Target: Sept 2025</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+<!-- ----------------------------------------------------------------------- -->
+<!-- Projects -->
+<!-- <section id="projects" class="py-20 bg-[#1e293b] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
+    <div class="grid md:grid-cols-2 gap-8"> -->
+
+      <!-- Project Placeholder 1 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-semibold text-cyan-300">AI-Powered App</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            Currently building an intelligent AI tool. This project will be revealed soon!
+          </p>
+          <div class="mt-3 text-sm text-cyan-400 space-x-2">
+            <span>#AI</span><span>#ML</span><span>#Confidential</span>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Project Placeholder 2 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-semibold text-cyan-300">IoT System</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            A real-world IoT application is under development. Exciting features coming soon!
+          </p>
+          <div class="mt-3 text-sm text-cyan-400 space-x-2">
+            <span>#IoT</span><span>#ESP32</span><span>#Firebase</span>
+          </div>
+        </div>
+      </div> -->
+
+      <!-- Project Placeholder 3 -->
+      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-semibold text-cyan-300">Web Dashboard</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            A modern, interactive dashboard is in progress. Will be live with full features soon.
+          </p>
+          <div class="mt-3 text-sm text-cyan-400 space-x-2">
+            <span>#WebApp</span><span>#Frontend</span><span>#ComingSoon</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div> -->
+  <!-- ----------------------------------------------------------- -->
+ <!-- Project Coming Soon Card -->
+
+<section id="projects" class="py-20 bg-[#1e293b] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects (Update will be soon)</h2>
+    <div class="grid md:grid-cols-2 gap-8">
+  <!-- Project - 1 -->
+      <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-semibold text-cyan-300">Project in Progress</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            Currently building something exciting with AI/IoT/Web. Stay tuned!
+          </p>
+          <div class="mt-3 text-sm text-cyan-400">
+            <span>#ComingSoon</span>
+          </div>
+          <!-- Progress Info -->
+          <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
+            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 60%;"></div>
+          </div>
+          <p class="text-xs text-gray-400 mt-1">Progress: 60%</p>
+          <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
+        </div>
+      </div>
+  <!-- Project - 2 -->
+      <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
+        <div class="p-6 text-center">
+          <h3 class="text-xl font-semibold text-cyan-300">Project in Progress</h3>
+          <p class="text-gray-300 text-sm mt-2">
+            Currently building something exciting with AI/IoT/Web. Stay tuned!
+          </p>
+          <div class="mt-3 text-sm text-cyan-400">
+            <span>#ComingSoon</span>
+          </div>
+          <!-- Progress Info -->
+          <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
+            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 10%;"></div>
+          </div>
+          <p class="text-xs text-gray-400 mt-1">Progress: 10%</p>
+          <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Timeline -->
+<section id="timeline" class="py-20 bg-[#0f172a] text-white">
+  <div class="container mx-auto px-6" data-aos="fade-up">
+    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">My Journey</h2>
+    <div class="relative border-l-4 border-cyan-400 pl-6 space-y-10">
+      <!-- Timeline Items... same -->
+
+      <!-- Timeline Item -->
+      <div>
+        <span class="text-sm text-cyan-300 font-semibold">2024 – Started CSE</span>
+        <h3 class="text-lg font-bold">My Tech Journey Begins</h3>
+        <p class="text-gray-400 text-sm mt-1">
+          Enrolled in Computer Science, got my first exposure to coding with C++ and Python.
+        </p>
+      </div>
+      <!-- Timeline Item -->
+      <div>
+        <span class="text-sm text-cyan-300 font-semibold">2024 – Ideathon (College Level)</span>
+        <h3 class="text-lg font-bold">My Ideation Journey Begins</h3>
+        <p class="text-gray-400 text-sm mt-1">
+          Participated in my first college ideathon where I explored real-world tech problems and presented solutions through structured ideas and PPTs.
+        </p>
+      </div>
+
+      <!-- Timeline Item -->
+      <div>
+        <span class="text-sm text-cyan-300 font-semibold">2024 – Exploratory Project (Frontend Only)</span>
+        <h3 class="text-lg font-bold">📄 Smart Report Card Generator</h3>
+        <p class="text-gray-400 text-sm mt-1">
+          Built a frontend web app to calculate and generate student report cards based on subject marks. Implemented logic for grading, percentage, and created a downloadable marksheet using HTML, CSS, and JavaScript.
+        </p>
+      </div>
+      <!-- Timeline Item -->
+      <div>
+        <span class="text-sm text-cyan-300 font-semibold">2024 – First Hackathon: Rackon 6.0 </span>
+        <h3 class="text-lg font-bold">🚀 From Ideas to Execution  </h3>
+        <p class="text-gray-400 text-sm mt-1">
+          Participated in my first hackathon (Rackon 6.0), where I built a working prototype of Disaster Management System to solve Public Safety. It was my first hands-on experience turning ideas into live tech solutions.
+        </p>
+      </div>
+
+      <!-- Timeline Item -->
+      <div>
+        <span class="text-sm text-cyan-300 font-semibold">2025 – In-house Summer Training (JIET University)</span>
+        <h3 class="text-lg font-bold">📱 My First Android App – Firebase Login </h3>
+        <p class="text-gray-400 text-sm mt-1">
+          As part of my college’s in-house summer training, I explored <b>Android App Development</b> using <b>Android Studio</b> and <b>Firebase</b>.  
+Built my first working Android application with a login and registration <br>
+
+- Integrated <b>Firebase Authentication</b> for secure login/signup. <br>
+- Designed a clean mobile UI using XML layouts. <br>
+- Learned the basics of app lifecycle, UI components, and user input validation.
+        </p>
+      </div>
+
+      <!-- Timeline Item -->
+      <div>
+        <span class="text-sm text-cyan-300 font-semibold">2025 – Portfolio Live</span>
+        <h3 class="text-lg font-bold">Public Developer Identity</h3>
+        <p class="text-gray-400 text-sm mt-1">
+          Launched personal website, actively contributing to open source and hackathons.
+        </p>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-[#1e293b] text-white">
+    <div class="container mx-auto px-6 max-w-2xl" data-aos="fade-up">
+      <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Contact Me</h2>
+      <form action="https://formspree.io/f/mqabrgrv" method="POST" class="space-y-6">
+        <!-- Name, Email, Message -->
+         <!-- Name -->
+      <div>
+        <label class="block mb-2 text-sm">Your Name</label>
+        <input type="text" name="name" required placeholder="Enter your name"
+          class="w-full px-4 py-3 rounded-lg bg-[#0f172a] text-white border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label class="block mb-2 text-sm">Your Email</label>
+        <input type="email" name="email" required placeholder="you@example.com"
+          class="w-full px-4 py-3 rounded-lg bg-[#0f172a] text-white border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400">
+      </div>
+
+      <!-- Message -->
+      <div>
+        <label class="block mb-2 text-sm">Your Message</label>
+        <textarea name="message" rows="5" required placeholder="Let's connect!"
+          class="w-full px-4 py-3 rounded-lg bg-[#0f172a] text-white border border-cyan-400 focus:outline-none focus:ring-2 focus:ring-cyan-400"></textarea>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="text-center">
+        <button type="submit"
+          class="bg-cyan-400 text-[#0f172a] font-semibold px-6 py-3 rounded-full hover:bg-cyan-300 transition">
+          Send Message
+        </button>
+      </div>
+        <!-- Submit button -->
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-[#0f172a] text-white py-6 text-center text-sm">
+    <div class="flex justify-center space-x-4 mb-2">
+      <a href="https://github.com/krishnaKunalDadhich" target="_blank" aria-label="GitHub" class="hover:text-cyan-400">
+        <i class="fab fa-github text-xl"></i>
+      </a>
+      <a href="https://linkedin.com/in/krishnakunaldadhich" target="_blank" aria-label="LinkedIn" class="hover:text-cyan-400">
+        <i class="fab fa-linkedin text-xl"></i>
+      </a>
+      <a href="mailto:krishnakunaldadhich@gmail.com" aria-label="Email" class="hover:text-cyan-400">
+        <i class="fas fa-envelope text-xl"></i>
+      </a>
+    </div>
+    <p class="text-gray-400">&copy; 2025 Krishna Kunal Dadhich. All rights reserved.</p>
+  </footer>
+
+  <!-- External JS -->
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true });
+    window.addEventListener('load', AOS.refresh);
+
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Scroll-to-Top Button -->
+<button onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
+  class="fixed bottom-5 right-5 bg-cyan-400 text-[#0f172a] p-3 rounded-full shadow-md hover:bg-cyan-300 transition z-50"
+  aria-label="Scroll to top">
+  ↑
+</button>
+
+</body>
+
+</html>
