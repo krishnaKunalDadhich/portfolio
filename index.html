@@ -1,1500 +1,347 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
-
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Krishna Kunal Dadhich | Portfolio</title>
-  <meta name="author" content="Krishna Kunal Dadhich" />
-  <meta property="og:title" content="Krishna Kunal Dadhich | Portfolio" />
-  <meta name="description" content="Portfolio of Krishna Kunal Dadhich – aspiring software engineer, frontend developer, and AI & IoT innovator. Explore my projects, skills, and journey." />
-  <meta property="og:image" content="https://krishnakunaldadhich.github.io/portfolio/preview-image.png" />
-  <meta property="og:url" content="https://krishnakunaldadhich.github.io/portfolio/" />
-  <meta name="twitter:card" content="summary_large_image" />
-
-  <!-- ✅ Correct Favicon -->
-  <link rel="icon" href="favicon1.ico" type="image/x-icon" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0e13">
+  <meta name="author" content="Krishna Kunal Dadhich">
+  <meta name="description" content="Krishna Kunal Dadhich is a Computer Science and Engineering student building practical web applications and machine learning projects. Explore his work, skills, education and experience.">
+  <meta name="keywords" content="Krishna Kunal Dadhich, software engineer, full-stack developer, JIET University, portfolio, web development, machine learning">
+  <link rel="canonical" href="https://krishnakunaldadhich.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Krishna Kunal Dadhich | Aspiring Software Engineer">
+  <meta property="og:description" content="Computer Science student building practical digital products through software development and problem solving.">
+  <meta property="og:url" content="https://krishnakunaldadhich.github.io/portfolio/">
+  <meta property="og:image" content="https://krishnakunaldadhich.github.io/portfolio/preview-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Krishna Kunal Dadhich | Aspiring Software Engineer</title>
+  <link rel="icon" href="favicon1.ico" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-  body {
-    font-family: 'Inter', sans-serif;
-  }
-</style>
-
-
-  <!-- CSS & Fonts -->
-  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    ::selection {
-      background: #00bcd4;
-      color: white;
-    }
-    html {
-  scroll-behavior: smooth;
-}
-/* Nav underline animation */
-.nav-link {
-  position: relative;
-  color: #d1d5db;
-  transition: color 0.3s ease;
-}
-
-.nav-link::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  bottom: -6px;
-  width: 0;
-  height: 2px;
-  background-color: #22d3ee;
-  transition: width 0.3s ease;
-}
-
-.nav-link:hover {
-  color: #22d3ee;
-}
-
-.nav-link:hover::after {
-  width: 100%;
-}
-
-/* Mobile links */
-.mobile-link {
-  display: block;
-  color: #d1d5db;
-  font-size: 1rem;
-  padding: 0.5rem 0;
-}
-
-.mobile-link:hover {
-  color: #22d3ee;
-}
-/* ===== Hero Animations ===== */
-@keyframes gradientMove {
-  0% { background-position: 0% 50%; }
-  50% { background-position: 100% 50%; }
-  100% { background-position: 0% 50%; }
-}
-
-.animate-gradient {
-  background-size: 300% 300%;
-  animation: gradientMove 6s ease infinite;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-6px); }
-}
-
-.float {
-  animation: float 3s ease-in-out infinite;
-}
-
-@keyframes scrollBounce {
-  0%, 100% { transform: translateY(0); opacity: 0.6; }
-  50% { transform: translateY(8px); opacity: 1; }
-}
-
-.scroll-indicator {
-  animation: scrollBounce 1.6s infinite;
-}
-
-  </style>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-<body class="bg-[#0f172a] text-white font-sans">
-
-  <!-- Navbar -->
-  <header class="fixed top-0 w-full z-50 bg-[#020617]/80 backdrop-blur border-b border-white/10">
-  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-
-    <!-- Logo / Name -->
-    <a href="#home" class="text-xl font-semibold text-cyan-400 tracking-wide">
-      Krishna Kunal Dadhich
-    </a>
-
-    <!-- Desktop Nav -->
-    <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-
-      <a href="#about" class="nav-link">About</a>
-      <a href="#education" class="nav-link">Education</a>
-      <a href="#skills" class="nav-link">Skills</a>
-      <a href="#projects" class="nav-link">Projects</a>
-      <a href="#experience" class="nav-link">Experience</a>
-      <a href="#certificates" class="nav-link">Certificates</a>
-      <!-- <a href="#journey" class="nav-link">Journey</a> -->
-      <a href="#contact"
-         class="px-4 py-2 rounded-full border border-cyan-400
-                text-cyan-400 hover:bg-cyan-400 hover:text-[#020617]
-                transition">
-        Contact
+  <header class="site-header" id="top">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="Krishna Kunal Dadhich home">
+        <span class="brand-mark">K<span>.</span></span>
+        <span class="brand-name">Krishna Kunal Dadhich</span>
       </a>
-
-    </nav>
-
-    <!-- Mobile Menu Button -->
-    <button id="menuBtn"
-        class="md:hidden text-cyan-400 text-2xl focus:outline-none z-50 relative">
-
-      ☰
-    </button>
-
-  </div>
-
-  <!-- Mobile Menu -->
-  <div id="mobileMenu"
-     class="hidden md:hidden fixed top-[72px] left-0 w-full
-            bg-[#020617]/95 border-t border-white/10
-            px-6 py-6 space-y-4 z-40">
-
-
-    <a href="#about" class="mobile-link">About</a>
-    <a href="#education" class="mobile-link">Education</a>
-    <a href="#skills" class="mobile-link">Skills</a>
-    <a href="#projects" class="mobile-link">Projects</a>
-    <a href="#experience" class="mobile-link">Experience</a>
-    <a href="#certificates" class="mobile-link">Certificates</a>
-    <!-- <a href="#journey" class="mobile-link">Journey</a> -->
-    <a href="#contact"
-       class="block text-center px-4 py-2 rounded-full
-              bg-cyan-400 text-[#020617] font-semibold">
-      Contact
-    </a>
-  </div>
-</header>
-
-<!-- Hero Section -->
-<section id="hero"
-  class="relative min-h-screen flex items-center justify-center text-center
-         overflow-hidden bg-[#0f172a] pt-24 md:pt-36 px-4">
-
-  <!-- Animated Background Glow -->
-  <div class="absolute inset-0 -z-10">
-    <div class="absolute top-1/3 left-1/4 w-72 h-72 bg-cyan-400/20 rounded-full blur-3xl"></div>
-    <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-purple-500/20 rounded-full blur-3xl"></div>
-  </div>
-
-  <!-- Content -->
-  <div class="max-w-4xl w-full z-10" data-aos="fade-up">
-
-    <!-- Heading -->
-    <h1
-      class="text-4xl sm:text-5xl md:text-6xl font-extrabold leading-tight
-             text-transparent bg-clip-text
-             bg-gradient-to-r from-cyan-400 via-blue-400 to-purple-500
-             animate-gradient">
-      Hi, I’m Krishna Kunal Dadhich
-    </h1>
-
-    <!-- Subtitle -->
-    <p class="mt-6 text-lg md:text-xl text-gray-400 max-w-2xl mx-auto"
-   data-aos="fade-up" data-aos-delay="200">
-
-  Aspiring Software Engineer •
-  <span id="typingText"
-      class="text-cyan-400 font-semibold after:content-['|']
-             after:ml-1 after:animate-pulse"></span>
-
-</p>
-
-
-    <!-- CTA Buttons -->
-    <div class="mt-8 flex flex-col sm:flex-row justify-center items-center gap-4">
-      <a href="#contact"
-         class="w-full sm:w-auto text-center bg-cyan-400 text-[#0f172a] px-6 py-3 rounded-full font-semibold hover:bg-cyan-300 transition duration-300 shadow-lg">
-         Let’s Connect →
-      </a>
-      <a href="https://drive.google.com/file/d/1VWgusnMt1LhlBjtdU-SEQ4Zpq3QLfHr9/view?usp=drive_link" download
-         class="w-full sm:w-auto text-center flex items-center justify-center gap-2 border border-cyan-400 text-cyan-400 px-6 py-3 rounded-full font-semibold hover:bg-cyan-400 hover:text-[#0f172a] transition duration-300 shadow-lg">
-         <i class="fas fa-download"></i> View Resume
-      </a>
-      <a href="mailto:krishnakunaldadhich@gmail.com"
-         class="w-full sm:w-auto text-center flex items-center justify-center gap-2 border border-white/20 text-white px-6 py-3 rounded-full font-semibold hover:bg-white/10 transition duration-300 shadow">
-         <i class="fas fa-briefcase"></i> Hire Me
-      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primaryNav">
+        <span></span><span></span>
+      </button>
+      <nav class="primary-nav" id="primaryNav" aria-label="Primary navigation">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+      <a class="nav-contact" href="#contact">Let's talk <span aria-hidden="true">↗</span></a>
     </div>
-  </div>
-  
-  <!-- Background SVG Blob -->
-  <div class="absolute top-[-50px] right-[-50px] opacity-20 w-[500px] h-[500px] -z-0">
-    <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-      <path fill="#00bcd4" d="M41.1,-70.5C52.4,-60.5,61.2,-52,69.3,-41.1C77.4,-30.2,84.8,-16.9,81.8,-5C78.8,6.9,65.4,17.5,55.5,27.4C45.5,37.3,39,46.4,30.5,56.4C22,66.4,11,77.3,-0.5,78.1C-12.1,79,-24.1,69.7,-31.4,59.2C-38.7,48.7,-41.4,37,-51.5,26.4C-61.5,15.7,-79,6.1,-80.2,-4.5C-81.3,-15.1,-66.2,-26.8,-54.9,-37.6C-43.5,-48.4,-35.9,-58.2,-25.5,-68.3C-15,-78.3,-2.5,-88.6,9.1,-91.3C20.7,-94,41.4,-89.4,41.1,-70.5Z" transform="translate(100 100)" />
-    </svg>
-  </div>
-</section>
-<!-- About -->
-  <section id="about" class="py-20 bg-[#0f172a] text-white">
-    <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-10" data-aos="fade-up">
-      <div class="flex-shrink-0">
-        <img src="kk.png" alt="Krishna Kunal Dadhich Avatar" class="rounded-full w-44 h-44 object-cover shadow-lg">
+  </header>
 
-      </div>
-      <div>
-        <h2 class="text-3xl font-bold text-cyan-400 mb-4" style="text-align: center;">About Me</h2>
-        <!-- Description -->
-      <p class="text-lg leading-relaxed text-gray-400 mb-6">
-        I’m <span class="text-white font-semibold">Krishna Kunal Dadhich</span>,
-        a Computer Science & Engineering student who loves building
-        <span class="text-cyan-400">clean, meaningful tech solutions</span>.
-        I enjoy turning ideas into real products using code, creativity,
-        and problem-solving.
-      </p>
-
-      <p class="text-lg leading-relaxed text-gray-400 mb-8">
-        Currently, I’m focused on strengthening my foundations in
-        <span class="text-white">Data Structures & Algorithms</span>,
-        while actively exploring
-        <span class="text-white">Frontend Development, AI, and IoT</span>.
-        My goal is to grow into a top-tier software engineer who builds
-        impactful and scalable systems.
-      </p>
-
-      <!-- Highlights -->
-      <div class="grid sm:grid-cols-2 gap-4">
-
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
-                    hover:border-cyan-400/40 transition"
-             data-aos="zoom-in" data-aos-delay="100">
-          <h4 class="font-semibold text-white mb-1">🎯 Career Goal</h4>
-          <p class="text-sm text-gray-400">
-            Become a top 1% software engineer and work on impactful products
-          </p>
+  <main id="main">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow"><span class="status-dot"></span> COMPUTER SCIENCE & ENGINEERING · JODHPUR, INDIA</p>
+          <p class="hero-greeting">Hello, I'm</p>
+          <h1 id="hero-title">Krishna Kunal <span>Dadhich.</span></h1>
+          <div class="role-line"><span class="role-prefix">I enjoy building as a</span> <span class="typed-role" id="typedRole">Full-Stack Developer</span><span class="typing-cursor" aria-hidden="true"></span></div>
+          <p class="hero-description">A CSE student learning by building — from web applications and backend workflows to practical machine learning projects. I like turning clear ideas into useful, working software.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="Krishna%20Kunal%20-%20Resume.pdf" target="_blank" rel="noopener noreferrer">View resume <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-meta">
+            <span><span class="meta-line"></span> B.Tech CSE · 2024—2028</span>
+            <span>Discipline Creates Destiny.</span>
+          </div>
         </div>
 
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
-                    hover:border-purple-400/40 transition"
-             data-aos="zoom-in" data-aos-delay="200">
-          <h4 class="font-semibold text-white mb-1">💻 Core Interests</h4>
-          <p class="text-sm text-gray-400">
-            Frontend Development, AI/ML, IoT & Problem Solving
-          </p>
-        </div>
-
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
-                    hover:border-cyan-400/40 transition"
-             data-aos="zoom-in" data-aos-delay="300">
-          <h4 class="font-semibold text-white mb-1">🚀 Current Focus</h4>
-          <p class="text-sm text-gray-400">
-            DSA, projects, internships & real-world learning
-          </p>
-        </div>
-
-        <div class="p-4 rounded-2xl bg-white/5 border border-white/10
-                    hover:border-purple-400/40 transition"
-             data-aos="zoom-in" data-aos-delay="400">
-          <h4 class="font-semibold text-white mb-1">🤝 Work Style</h4>
-          <p class="text-sm text-gray-400">
-            Curious, consistent, collaborative, and growth-oriented
-          </p>
+        <div class="hero-visual" data-reveal>
+          <div class="portrait-frame">
+            <div class="portrait-grid" aria-hidden="true"></div>
+            <div class="portrait-orbit orbit-one" aria-hidden="true"></div>
+            <div class="portrait-orbit orbit-two" aria-hidden="true"></div>
+            <img class="profile-photo" src="kk.png" alt="Portrait of Krishna Kunal Dadhich" fetchpriority="high">
+            <div class="portrait-index">KKD <span>/ 01</span></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-symbol">⌘</span><span>Build · Learn · Repeat</span></div>
+          <div class="floating-note note-bottom"><span class="note-pulse"></span><span>Always improving</span></div>
+          <p class="visual-caption">Curiosity in thought. Discipline in execution.</p>
         </div>
       </div>
-    </div>
-  </section>
-<!-- Education -->
-<section id="education" class="py-20 bg-[#0f172a] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-12 text-center">
-      Education
-    </h2>
+      <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span> SCROLL TO EXPLORE</a>
+    </section>
 
-    <div class="relative max-w-7xl mx-auto border-l-4 border-cyan-400 pl-10 space-y-12">
+    <section class="section section-about" id="about" aria-labelledby="about-title">
+      <div class="section-wrap">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">01 / A LITTLE ABOUT ME</p>
+          <h2 id="about-title">Learning the craft.<br><span>Building with purpose.</span></h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-story" data-reveal>
+            <p class="lead-copy">I'm a Computer Science and Engineering student at <strong>JIET University, Jodhpur</strong>, with a growing interest in the way thoughtful software can make everyday tasks simpler.</p>
+            <p>I enjoy working across the stack: shaping clear interfaces, connecting them to backend logic, and understanding how data moves through an application. My projects have also introduced me to machine learning workflows and model evaluation.</p>
+            <p>I'm currently strengthening my software engineering foundations through hands-on projects, programming practice and continuous learning. My long-term goal is to contribute to a good engineering team and help build products that people can rely on.</p>
+            <div class="signature-line"><span class="signature-rule"></span><span>Discipline Creates Destiny.</span></div>
+          </div>
+          <div class="beyond-code" data-reveal>
+            <div class="beyond-header"><span class="eyebrow">BEYOND THE CODE</span><span class="mono-label">MY WORKING PRINCIPLES</span></div>
+            <article class="principle"><span class="principle-number">01</span><div><h3>Continuous learning</h3><p>Stay curious, ask better questions and keep improving the fundamentals.</p></div></article>
+            <article class="principle"><span class="principle-number">02</span><div><h3>Practical problem solving</h3><p>Learn by taking an idea from a problem statement to a working implementation.</p></div></article>
+            <article class="principle"><span class="principle-number">03</span><div><h3>Discipline & consistency</h3><p>Make steady progress through focused effort, feedback and iteration.</p></div></article>
+            <article class="principle"><span class="principle-number">04</span><div><h3>Useful outcomes</h3><p>Prefer understandable, maintainable solutions over complexity for its own sake.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
 
-
-
-      <!-- ================= COLLEGE ================= -->
-      <div class="relative">
-        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
-
-        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
-          <!-- Header -->
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            
-            <div class="flex items-center gap-4">
-              <img src="jiet.jpeg" alt="JIET University"
-                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
-              <div>
-                <h3 class="text-lg sm:text-xl font-semibold text-cyan-300">
-                  B.Tech – Computer Science & Engineering
-                </h3>
-                <p class="text-sm text-gray-400">Jodhpur Institute of Engineering & Technology, Jodhpur</p>
-              </div>
+    <section class="section" id="education" aria-labelledby="education-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><p class="eyebrow">02 / ACADEMIC FOUNDATION</p><h2 id="education-title">Education<span class="accent-dot">.</span></h2></div>
+          <p class="section-aside">The foundations behind<br>what I'm building today.</p>
+        </div>
+        <div class="education-list">
+          <article class="education-item education-current" data-reveal>
+            <div class="education-logo"><img src="jiet.jpeg" alt="JIET University logo" loading="lazy"></div>
+            <div class="education-main">
+              <div class="education-topline"><span class="tag tag-current">UNDERGRADUATE</span><span class="date-label">2024 — 2028</span></div>
+              <h3>B.Tech · Computer Science & Engineering</h3>
+              <p class="institution">JIET University · Jodhpur, Rajasthan</p>
+              <p class="education-description">Building a foundation in programming, data structures, object-oriented concepts, databases and software development.</p>
+              <div class="subject-tags"><span>Programming</span><span>Data Structures</span><span>OOP</span><span>Database Systems</span><span>Machine Learning</span></div>
             </div>
-            <span class="text-sm text-gray-400">2024 – 2028</span>
-          </div>
-
-          <!-- Intro -->
-          <p class="text-gray-300 text-sm mt-4 leading-relaxed">
-            Pursuing B.Tech in <span class="text-cyan-300">Computer Science & Engineering</span>
-            with a strong focus on programming fundamentals, software development,
-            and emerging technologies.
-          </p>
-
-          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
-            <li>Core subjects: C++, Python, Data Structures, OOPs</li>
-            <li>Hands-on experience with Web Development & AI/IoT projects</li>
-            <li>Participated in hackathons, ideathons, and technical events</li>
-            <li>Actively building real-world projects & portfolios</li>
-          </ul>
-
-          <!-- CGPA -->
-          <div class="mt-4">
-            <p class="text-sm text-gray-300 mb-1">CGPA: <span class="text-cyan-300">9.48 / 10</span></p>
-            <div class="w-full bg-gray-700 rounded-full h-2">
-              <div class="bg-cyan-400 h-2 rounded-full" style="width:94.8%"></div>
+            <div class="education-score"><strong>8.87</strong><span> / 10</span><small>Overall CGPA · last recorded</small></div>
+          </article>
+          <article class="education-item" data-reveal>
+            <div class="education-logo"><img src="mggs-logo.jpeg" alt="Mahatma Gandhi Government School logo" loading="lazy"></div>
+            <div class="education-main">
+              <div class="education-topline"><span class="tag">SENIOR SECONDARY</span><span class="date-label">2023 — 2024</span></div>
+              <h3>Class XII · Science</h3>
+              <p class="institution">Mahatma Gandhi Government School, Chainpura · RBSE</p>
             </div>
-          </div>
-
-          <!-- Skills -->
-          <!-- <div class="mt-4 flex flex-wrap gap-2 text-xs">
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">C++</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Python</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">DSA</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Web Dev</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">AI & IoT</span>
-          </div> -->
-
-          <!-- Documents -->
-          <!-- <div class="mt-5 flex flex-wrap gap-3">
-            <a href="/documents/college-marksheet.pdf" target="_blank"
-               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📄 Marksheet
-            </a>
-            <a href="/documents/college-id.pdf" target="_blank"
-               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              🎓 ID Proof
-            </a>
-          </div> -->
-        </div>
-      </div>
-
-      <!-- ================= CLASS 12 ================= -->
-      <div class="relative">
-        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
-
-        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
-          <div class="flex items-center justify-between flex-wrap gap-4">
-            <div class="flex items-center gap-4">
-              <img src="mggs-logo.jpeg" alt="RBSE"
-                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
-              <div>
-                <h3 class="text-lg font-semibold text-cyan-300">
-                  Senior Secondary (Class XII – Science)
-                </h3>
-                <p class="text-sm text-gray-400">RBSE Board · Mahatma Gandhi Government School, Chainpura, Jodhpur</p>
-              </div>
+            <div class="education-score"><strong>82%</strong><small>Class XII</small></div>
+          </article>
+          <article class="education-item" data-reveal>
+            <div class="education-logo"><img src="williams-academy-logo.jpeg" alt="William's Academy logo" loading="lazy"></div>
+            <div class="education-main">
+              <div class="education-topline"><span class="tag">SECONDARY</span><span class="date-label">2021 — 2022</span></div>
+              <h3>Class X</h3>
+              <p class="institution">William's Academy Senior Secondary School · RBSE</p>
             </div>
-            <span class="text-sm text-gray-400">2023 – 2024</span>
-          </div>
+            <div class="education-score"><strong>80.18%</strong><small>Class X</small></div>
+          </article>
+        </div>
+        <p class="fine-print">Academic details reflect the information currently available in my portfolio records.</p>
+      </div>
+    </section>
 
-          <p class="text-gray-300 text-sm mt-4">
-            Completed higher secondary education with a focus on
-            <span class="text-cyan-300">Physics, Chemistry, and Mathematics</span>.
-          </p>
+    <section class="section section-muted" id="skills" aria-labelledby="skills-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><p class="eyebrow">03 / TOOLS I WORK WITH</p><h2 id="skills-title">Technical skills<span class="accent-dot">.</span></h2></div>
+          <p class="section-aside">A practical toolkit that keeps<br>growing with every project.</p>
+        </div>
+        <div class="skills-grid">
+          <article class="skill-group" data-reveal><div class="skill-group-top"><span class="skill-index">01</span><span class="skill-icon">⌘</span></div><h3>Programming</h3><p>Languages used for coursework, problem solving and application logic.</p><div class="skill-pills"><span>Java</span><span>C++</span><span>Python</span><span>JavaScript</span></div></article>
+          <article class="skill-group" data-reveal><div class="skill-group-top"><span class="skill-index">02</span><span class="skill-icon">▤</span></div><h3>Frontend</h3><p>Building responsive interfaces and structured web experiences.</p><div class="skill-pills"><span>HTML5</span><span>CSS3</span><span>Tailwind CSS</span><span>React</span></div></article>
+          <article class="skill-group" data-reveal><div class="skill-group-top"><span class="skill-index">03</span><span class="skill-icon">⌁</span></div><h3>Backend & data</h3><p>Connecting application interfaces with server-side logic and storage.</p><div class="skill-pills"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>MongoDB</span><span>Firebase</span></div></article>
+          <article class="skill-group" data-reveal><div class="skill-group-top"><span class="skill-index">04</span><span class="skill-icon">▥</span></div><h3>AI & machine learning</h3><p>Working with data preparation, model training and evaluation fundamentals.</p><div class="skill-pills"><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Regression</span></div></article>
+          <article class="skill-group" data-reveal><div class="skill-group-top"><span class="skill-index">05</span><span class="skill-icon">↗</span></div><h3>Developer tools</h3><p>Tools used to write, test, version and inspect application code.</p><div class="skill-pills"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Postman</span></div></article>
+        </div>
+        <p class="fine-print">These are technologies I've used in projects, training or development practice—not percentage-based proficiency ratings.</p>
+      </div>
+    </section>
 
-          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
-            <li>Built strong analytical and problem-solving skills</li>
-            <li>Developed interest in engineering & technology</li>
-            <li>Prepared for competitive and technical entrance exams</li>
-          </ul>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><p class="eyebrow">04 / SELECTED WORK</p><h2 id="projects-title">Projects in practice<span class="accent-dot">.</span></h2></div>
+          <p class="section-aside">A few examples of ideas I've<br>worked to turn into software.</p>
+        </div>
 
-          <!-- Percentage -->
-          <div class="mt-4">
-            <p class="text-sm text-gray-300 mb-1">Percentage: <span class="text-cyan-300">82%</span></p>
-            <div class="w-full bg-gray-700 rounded-full h-2">
-              <div class="bg-cyan-400 h-2 rounded-full" style="width:82%"></div>
+        <article class="project-card project-featured" data-reveal>
+          <div class="project-art tradenest-art" aria-label="Abstract TradeNest project cover illustration">
+            <div class="art-topbar"><span class="art-brand"><i></i> tradenest</span><span class="art-window-dots">● ● ●</span></div>
+            <div class="art-dashboard">
+              <div class="art-sidebar"><b></b><i></i><i></i><i></i><i></i></div>
+              <div class="art-main"><div class="art-welcome"><span>MARKET WORKSPACE</span><b>Explore the market.</b></div><div class="art-stat-row"><i></i><i></i><i></i></div><div class="art-chart"><div class="chart-labels"><span>Overview</span><span>Performance</span></div><svg viewBox="0 0 440 125" role="img" aria-label="Decorative rising line chart illustration"><path d="M0 105 C30 95 42 100 70 76 S110 90 140 65 S175 80 205 48 S245 62 275 39 S315 52 345 22 S395 35 440 4" fill="none" stroke="#64d9c2" stroke-width="3" stroke-linecap="round"/><path d="M0 105 C30 95 42 100 70 76 S110 90 140 65 S175 80 205 48 S245 62 275 39 S315 52 345 22 S395 35 440 4 L440 125 L0 125Z" fill="url(#tradeFill)" opacity=".16"/><defs><linearGradient id="tradeFill" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#64d9c2"/><stop offset="1" stop-color="#64d9c2" stop-opacity="0"/></linearGradient></defs></svg></div></div>
             </div>
+            <span class="art-caption">PROJECT COVER · TRADE NEST</span>
           </div>
+          <div class="project-content">
+            <div class="project-meta"><span class="project-number">01 / FEATURED PROJECT</span><span class="tag tag-current">WEB APPLICATION</span></div>
+            <h3>TradeNest</h3>
+            <p class="project-summary">A trading-focused web platform presented through two connected experiences: a public-facing application and a separate dashboard interface.</p>
+            <div class="project-detail"><strong>What I built</strong><p>Worked across the platform structure, frontend experiences and supporting backend. The repository contains React applications and an Express/MongoDB backend, with dashboard components for account access and data presentation.</p></div>
+            <div class="project-tech"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>Chart.js</span></div>
+            <div class="project-links"><a class="text-link" href="https://tradenest-app.netlify.app" target="_blank" rel="noopener noreferrer">Open application <span>↗</span></a><a class="text-link" href="https://tradenest-dashboard.netlify.app" target="_blank" rel="noopener noreferrer">Open dashboard <span>↗</span></a><a class="text-link" href="https://github.com/krishnaKunalDadhich/tradenest-trading-platform" target="_blank" rel="noopener noreferrer">Source code <span>↗</span></a></div>
+          </div>
+        </article>
 
-          <!-- Skills -->
-          <!-- <div class="mt-4 flex flex-wrap gap-2 text-xs">
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Physics</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Chemistry</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Mathematics</span>
-          </div> -->
-
-          <!-- Docs -->
-          <!-- <div class="mt-5">
-            <a href="/documents/class12-marksheet.pdf" target="_blank"
-               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📄 Marksheet
-            </a>
-          </div> -->
-        </div>
-      </div>
-
-      <!-- ================= CLASS 10 ================= -->
-      <div class="relative">
-        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
-
-
-        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
-          <div class="flex items-center justify-between flex-wrap gap-4">
-            <div class="flex items-center gap-4">
-              <img src="williams-academy-logo.jpeg" alt="RBSE"
-                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
-              <div>
-                <h3 class="text-lg font-semibold text-cyan-300">
-                  Secondary Education (Class X)
-                </h3>
-                <p class="text-sm text-gray-400">RBSE Board · William's Academy Sr. Sec. School, Jodhpur</p>
-              </div>
+        <div class="project-grid">
+          <article class="project-card" data-reveal>
+            <div class="project-art bus-art" aria-label="Abstract campus bus route project cover illustration">
+              <div class="bus-route-head"><span>ROUTE INTELLIGENCE</span><b>Campus Bus ETA</b></div>
+              <div class="route-map"><div class="route-line"></div><span class="route-stop stop-a">Kishore Bagh</span><span class="route-stop stop-b">Ajeet Colony</span><span class="route-stop stop-c">JIET</span><div class="route-marker">ETA</div></div>
+              <div class="route-footer"><span>REGRESSION MODEL</span><span>LIVE ESTIMATE · CONCEPT</span></div>
             </div>
-            <span class="text-sm text-gray-400">2021 – 2022</span>
-          </div>
-
-          <p class="text-gray-300 text-sm mt-4">
-            Completed secondary education with a strong academic foundation
-            and discipline.
-          </p>
-
-          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
-            <li>Built fundamentals in mathematics & logical reasoning</li>
-            <li>Developed consistency, discipline, and learning habits</li>
-            <li>Discovered interest in computers and technology</li>
-          </ul>
-
-          <!-- Percentage -->
-          <div class="mt-4">
-            <p class="text-sm text-gray-300 mb-1">Percentage: <span class="text-cyan-300">80.18%</span></p>
-            <div class="w-full bg-gray-700 rounded-full h-2">
-              <div class="bg-cyan-400 h-2 rounded-full" style="width:80.18%"></div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">02 / MACHINE LEARNING</span><span class="tag">ACADEMIC PROJECT</span></div>
+              <h3>Campus Bus ETA Prediction</h3>
+              <p class="project-summary">A comparative regression project that estimates remaining campus bus travel time from a current stop to a downstream destination.</p>
+              <div class="project-detail"><strong>Approach</strong><p>Prepared trip-based features, compared five regression approaches and used GroupShuffleSplit to keep rows from the same trip together. The development dataset includes synthetic augmentation; observed-data validation remains limited.</p></div>
+              <div class="project-tech"><span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>Streamlit</span></div>
+              <div class="project-links"><a class="text-link" href="https://github.com/krishnaKunalDadhich/CampusBusETA" target="_blank" rel="noopener noreferrer">View repository <span>↗</span></a></div>
             </div>
-          </div>
+          </article>
 
-          <!-- Docs -->
-          <!-- <div class="mt-5">
-            <a href="/documents/class10-marksheet.pdf" target="_blank"
-               class="px-4 py-2 text-xs rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📄 Marksheet -->
-            </a>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
- <!-- Skills -->
-<section id="skills" class="py-20 bg-[#0f172a] text-white">
-    <div class="container mx-auto px-6" data-aos="fade-up">
-      <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">My Skills</h2>
-      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 text-center px-2 sm:px-0">
-        <!-- Skill Cards -->
-        <!-- Skill Card -->
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">HTML</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">CSS</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy" />
-        <p class="text-sm mt-2">JavaScript</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">Python</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">Firebase</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">C++</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">Tailwind CSS</p>
-      </div>
-
-      <div class="bg-[#1e293b] rounded-xl py-6 px-4 hover:scale-105 transition shadow-md">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" class="w-10 h-10 mx-auto mb-2" loading="lazy"/>
-        <p class="text-sm mt-2">GitHub</p>
-      </div>
-      </div>
-    </div>
-  </section>
-
-
-
-
-  <!-- Projects -->
-  <!-- <section id="projects" class="py-20 bg-[#1e293b] text-white">
-    <div class="container mx-auto px-6" data-aos="fade-up">
-      <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
-      <div class="grid md:grid-cols-2 gap-8"> -->
-        <!-- Replace image URLs with better placeholder -->
-         <!-- Project Card -->
-      <!-- Placeholder Project Card -->
-<!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-  <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-    Coming Soon
-  </div>
-  <div class="p-5">
-    <h3 class="text-xl font-semibold text-cyan-300">AI + IoT Based Projects</h3>
-    <p class="text-gray-300 text-sm mt-2">
-      Currently working on real-time dashboards and smart classification tools using AI, IoT, and Firebase.
-    </p>
-    <div class="mt-3 text-sm space-x-2 text-cyan-400">
-      <span>#ESP32</span><span>#ML</span><span>#Firebase</span>
-    </div>
-    <div class="mt-4 text-sm text-gray-500 italic">🚧 Work in Progress</div>
-  </div>
-</div> -->
-
-
-      <!-- Project Card 2 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-  <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-    Coming Soon
-  </div>
-  <div class="p-5">
-    <h3 class="text-xl font-semibold text-cyan-300">AI + IoT Based Projects</h3>
-    <p class="text-gray-300 text-sm mt-2">
-      Currently building real-time smart solutions using AI, IoT, and Firebase.
-    </p>
-    <div class="mt-3 text-sm space-x-2 text-cyan-400">
-      <span>#ESP32</span><span>#ML</span><span>#Firebase</span>
-    </div>
-
-     GitHub Button -->
-    <!-- <div class="mt-4">
-      <a href="https://github.com/krishnaKunalDadhich" target="_blank"
-        class="text-sm underline text-cyan-300 hover:text-white">
-        View My GitHub →
-      </a>
-    </div> --> 
-
-    <!-- Progress Info -->
-    <!-- <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
-      <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 60%;"></div>
-    </div>
-    <p class="text-xs text-gray-400 mt-1">Progress: 60%</p>
-    <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
-  </div>
-</div> -->
-
-        <!-- Project cards remain same structure -->
-      <!-- </div>
-    </div>
-  </section> -->
-  <!-- ------------------------------------------------------------------- -->
-   <!-- Projects -->
-    <!-- <hr>
-<section id="projects" class="py-20 bg-[#1e293b] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
-    <div class="grid md:grid-cols-2 gap-8"> -->
-
-      <!-- Project 1 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-          In Progress
-        </div>
-        <div class="p-5">
-          <h3 class="text-xl font-semibold text-cyan-300">AI-Powered Career Insight Tool</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            A smart application that reads documents and matches them with goals using NLP. Helps users identify best-fit opportunities.
-          </p>
-          <div class="mt-3 text-sm space-x-2 text-cyan-400">
-            <span>#Python</span><span>#Flask</span><span>#NLP</span>
-          </div>
-          <div class="mt-4 text-sm text-gray-400 italic">🔐 Prototype in progress – Private Repo</div>
-        </div>
-      </div> -->
-
-      <!-- Project 2 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-          Building Backend & UI
-        </div>
-        <div class="p-5">
-          <h3 class="text-xl font-semibold text-cyan-300">Real-Time Smart Monitoring Dashboard</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            An IoT-based dashboard that collects and classifies data using sensors, cloud database, and an AI classifier.
-          </p>
-          <div class="mt-3 text-sm space-x-2 text-cyan-400">
-            <span>#ESP32</span><span>#Firebase</span><span>#ML</span>
-          </div>
-          <div class="mt-4 text-sm text-gray-400 italic">💡 Launching Q3 2025</div>
-        </div>
-      </div> -->
-
-      <!-- Project 3 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition md:col-span-2">
-        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-          Concept Finalized
-        </div>
-        <div class="p-5">
-          <h3 class="text-xl font-semibold text-cyan-300">AI EdTech Visualizer</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            A personalized learning dashboard that visualizes data and predicts academic trends using AI models.
-          </p>
-          <div class="mt-3 text-sm space-x-2 text-cyan-400">
-            <span>#AI</span><span>#DataViz</span><span>#Python</span>
-          </div>
-          <div class="mt-4 text-sm text-gray-400 italic">🚧 Currently under research & development</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
- ------------------------------------------------------------------- -->
-   <!-- Projects -->
-    <!-- Projects -->
-<!-- <section id="projects" class="py-20 bg-[#1e293b] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
-    <div class="grid md:grid-cols-2 gap-8"> -->
-
-      <!-- Project 1: Graph-Based Dashboard -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-          Interactive Charts Coming Soon
-        </div>
-        <div class="p-5">
-          <h3 class="text-xl font-semibold text-cyan-300">AI-Powered Dashboard Visualizer</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            A smart dashboard that analyzes user data and visualizes performance metrics using interactive graphs, charts, and ML-driven insights.
-          </p>
-          <div class="mt-3 text-sm space-x-2 text-cyan-400">
-            <span>#Python</span><span>#Chart.js</span><span>#Tailwind</span><span>#ML</span>
-          </div>
-          <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
-            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 45%;"></div>
-          </div>
-          <p class="text-xs text-gray-400 mt-1">Progress: 45% – UI Designing Phase</p>
-        </div>
-      </div> -->
-
-      <!-- Project 2: AI Career Tool (Hidden Name) -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-          ML Engine in Training
-        </div>
-        <div class="p-5">
-          <h3 class="text-xl font-semibold text-cyan-300">AI Career Insight Tool</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            An intelligent application that analyzes professional documents and helps align with matching job profiles using AI/NLP.
-          </p>
-          <div class="mt-3 text-sm space-x-2 text-cyan-400">
-            <span>#Flask</span><span>#NLP</span><span>#Python</span>
-          </div>
-          <div class="mt-4 text-sm text-gray-400 italic">🔐 Private Build – Deploying Soon</div>
-        </div>
-      </div> -->
-
-      <!-- Project 3: IoT Water Quality Monitor (Generic Name) -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition md:col-span-2">
-        <div class="flex items-center justify-center h-[200px] bg-[#0f172a] text-gray-400 italic text-lg">
-          Cloud Connection Setup Pending
-        </div>
-        <div class="p-5">
-          <h3 class="text-xl font-semibold text-cyan-300">Smart Environmental Monitoring System</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            An IoT-based system using sensors and cloud platforms to monitor environmental parameters with real-time AI-based classification and alerts.
-          </p>
-          <div class="mt-3 text-sm space-x-2 text-cyan-400">
-            <span>#ESP32</span><span>#Firebase</span><span>#TDS</span><span>#AI</span>
-          </div>
-          <div class="mt-4 text-sm text-gray-400 italic">📡 Beta Version Target: Sept 2025</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section> -->
-<!-- ----------------------------------------------------------------------- -->
-<!-- Projects -->
-<!-- <section id="projects" class="py-20 bg-[#1e293b] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects</h2>
-    <div class="grid md:grid-cols-2 gap-8"> -->
-
-      <!-- Project Placeholder 1 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="p-6 text-center">
-          <h3 class="text-xl font-semibold text-cyan-300">AI-Powered App</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            Currently building an intelligent AI tool. This project will be revealed soon!
-          </p>
-          <div class="mt-3 text-sm text-cyan-400 space-x-2">
-            <span>#AI</span><span>#ML</span><span>#Confidential</span>
-          </div>
-        </div>
-      </div> -->
-
-      <!-- Project Placeholder 2 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="p-6 text-center">
-          <h3 class="text-xl font-semibold text-cyan-300">IoT System</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            A real-world IoT application is under development. Exciting features coming soon!
-          </p>
-          <div class="mt-3 text-sm text-cyan-400 space-x-2">
-            <span>#IoT</span><span>#ESP32</span><span>#Firebase</span>
-          </div>
-        </div>
-      </div> -->
-
-      <!-- Project Placeholder 3 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="p-6 text-center">
-          <h3 class="text-xl font-semibold text-cyan-300">Web Dashboard</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            A modern, interactive dashboard is in progress. Will be live with full features soon.
-          </p>
-          <div class="mt-3 text-sm text-cyan-400 space-x-2">
-            <span>#WebApp</span><span>#Frontend</span><span>#ComingSoon</span>
-          </div>
-        </div>
-      </div>
-
-    </div>
-  </div> -->
-  <!-- ----------------------------------------------------------- -->
- <!-- Project Coming Soon Card -->
-
-<section id="projects" class="py-20 bg-[#1e293b] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">Projects (Update will be soon)</h2>
-    <div class="grid md:grid-cols-2 gap-8">
-  <!-- Project - 1 -->
-      <!-- <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition">
-        <div class="p-6 text-center">
-          <h3 class="text-xl font-semibold text-cyan-300">Project in Progress</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            Currently building something exciting with AI/IoT/Web. Stay tuned!
-          </p>
-          <div class="mt-3 text-sm text-cyan-400">
-            <span>#ComingSoon</span>
-          </div> -->
-          <!-- Progress Info -->
-          <!-- <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
-            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 60%;"></div>
-          </div>
-          <p class="text-xs text-gray-400 mt-1">Progress: 60%</p>
-          <p class="text-xs text-gray-500 mt-2 italic">✨ Portfolio updates coming August 2025</p>
-        </div>
-      </div> -->
-  <!-- Project - 2 -->
-      <div class="bg-white/10 backdrop-blur rounded-xl overflow-hidden shadow-xl hover:scale-[1.02] transition" style="text-align: center;">
-        <div class="p-6 text-center">
-          <h3 class="text-xl font-semibold text-cyan-300">Project in Progress</h3>
-          <p class="text-gray-300 text-sm mt-2">
-            Currently building something exciting with AI/IoT/Web. Stay tuned!
-          </p>
-          <div class="mt-3 text-sm text-cyan-400">
-            <span>#ComingSoon</span>
-          </div>
-          <!-- Progress Info -->
-          <div class="w-full bg-gray-700 rounded-full h-2.5 mt-4">
-            <div class="bg-cyan-400 h-2.5 rounded-full" style="width: 90%;"></div>
-          </div>
-          <p class="text-xs text-gray-400 mt-1">Progress: 90%</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- Experience -->
-<section id="experience" class="py-20 bg-[#0f172a] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-12 text-center">
-      Experience
-    </h2>
-
-    <!-- Timeline Wrapper -->
-    <div class="relative max-w-7xl mx-auto border-l-4 border-cyan-400 pl-10 space-y-12">
-
-
-      <!-- Experience Item -->
-      <div class="relative mb-12">
-        <!-- Dot -->
-        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
-
-        <!-- Card -->
-        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
-
-          <!-- Header -->
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            <div class="flex items-center gap-4">
-              <!-- Company Logo -->
-              <img src="pratinik-infotech-logo.png"
-                   alt="Pratinik Infotech Logo"
-                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
-
-              <div>
-                <h3 class="text-xl font-semibold text-cyan-300">
-                  Full Stack Developer Intern
-                </h3>
-                <p class="text-sm text-gray-400">
-                  Pratinik Infotech · Internship · Remote
-                </p>
-              </div>
+          <article class="project-card" data-reveal>
+            <div class="project-art spotify-art" aria-label="Abstract Spotify Clone project cover illustration">
+              <div class="spotify-head"><span class="spotify-logo">◖</span><span>YOUR LIBRARY</span><span>•••</span></div>
+              <div class="spotify-feature"><div class="spotify-disc"></div><div><span>FRONTEND PRACTICE</span><b>Made for discovery.</b><small>Interface recreation</small></div></div>
+              <div class="spotify-cards"><i></i><i></i><i></i></div>
+              <div class="spotify-player"><span>◀</span><span class="spotify-play">▶</span><span>▶</span><div></div></div>
             </div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">03 / FRONTEND</span><span class="tag">UI RECREATION</span></div>
+              <h3>Spotify Clone</h3>
+              <p class="project-summary">A frontend recreation of Spotify's desktop-style web player, focused on layout, visual hierarchy and responsive styling.</p>
+              <div class="project-detail"><strong>Implementation</strong><p>Built the multi-panel interface, navigation, music-category cards and a styled player area using HTML and CSS. The player controls are interface elements, not a connected streaming service.</p></div>
+              <div class="project-tech"><span>HTML5</span><span>CSS3</span><span>Flexbox</span><span>Font Awesome</span></div>
+              <div class="project-links"><a class="text-link" href="https://krishnakunaldadhich.github.io/spotify-clone/" target="_blank" rel="noopener noreferrer">Live preview <span>↗</span></a><a class="text-link" href="https://github.com/krishnaKunalDadhich/spotify-clone" target="_blank" rel="noopener noreferrer">Source code <span>↗</span></a></div>
+            </div>
+          </article>
 
-            <span class="text-sm text-gray-400">
-              Dec 2025 – Present
-            </span>
-          </div>
+          <article class="project-card project-taskflow" data-reveal>
+            <div class="project-art task-art" aria-label="Abstract task management project cover illustration">
+              <div class="task-head"><span>TASKFLOW / WORKSPACE</span><span class="task-avatar">K</span></div>
+              <div class="task-columns"><div><small>TO DO</small><i></i><i></i></div><div><small>IN PROGRESS</small><i></i><i></i></div><div><small>DONE</small><i></i></div></div>
+              <div class="task-foot">PLAN · BUILD · REVIEW</div>
+            </div>
+            <div class="project-content">
+              <div class="project-meta"><span class="project-number">04 / FULL-STACK DEVELOPMENT</span><span class="tag">INTERNSHIP PROJECT</span></div>
+              <h3>TaskFlow</h3>
+              <p class="project-summary">A task-management application developed during my full-stack development internship.</p>
+              <div class="project-detail"><strong>Project exposure</strong><p>Worked with a full-stack web stack involving React, Node.js, Express, MongoDB, JWT authentication, role-based access and WebSockets.</p></div>
+              <div class="project-tech"><span>React</span><span>Node.js</span><span>MongoDB</span><span>JWT</span><span>WebSockets</span></div>
+              <p class="project-private-note">Source code and public demo are not currently available.</p>
+            </div>
+          </article>
+        </div>
+        <div class="github-cta" data-reveal><p>Want to explore more of my code?</p><a class="text-link" href="https://github.com/krishnaKunalDadhich" target="_blank" rel="noopener noreferrer">Visit my GitHub profile <span>↗</span></a></div>
+      </div>
+    </section>
 
-          <!-- Description -->
-          <p class="text-gray-300 text-sm mt-4 leading-relaxed">
-            Working as a <span class="text-cyan-300">Full Stack Development Intern</span>,
-            contributing to real-time web applications and gaining hands-on experience
-            in modern web technologies.
-          </p>
-
-          <!-- Responsibilities -->
-          <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
-            <li>Developed responsive UI using HTML, CSS, JavaScript & Tailwind CSS</li>
-            <li>Worked on frontend–backend integration</li>
-            <li>Collaborated with team on real-world production tasks</li>
-          </ul>
-
-          <!-- Tech Stack -->
-          <div class="mt-4 flex flex-wrap gap-2 text-xs">
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Full-Stack Development</span>
-          </div>
-
-          <!-- Download Buttons
-          <div class="mt-6 flex flex-wrap gap-4">
-            <a href="/documents/offer-letter.pdf" target="_blank"
-               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📄 Offer Letter
-            </a>
-
-            <a href="/documents/experience-letter.pdf" target="_blank"
-               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📜 Experience Letter
-            </a>
-
-            <a href="/documents/internship-certificate.pdf" target="_blank"
-               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              🏅 Completion Certificate
-            </a>
-          </div> -->
-
+    <section class="section section-muted" id="experience" aria-labelledby="experience-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><p class="eyebrow">05 / LEARNING THROUGH EXPERIENCE</p><h2 id="experience-title">Experience<span class="accent-dot">.</span></h2></div>
+          <p class="section-aside">Practical exposure, learning<br>and steady progress.</p>
+        </div>
+        <div class="experience-list">
+          <article class="experience-item" data-reveal>
+            <div class="experience-date">DEC 2025 — FEB 2026</div>
+            <div class="experience-marker"><span></span></div>
+            <div class="experience-body">
+              <div class="experience-company"><img src="pratinik-infotech-logo.png" alt="Pratinik Infotech logo" loading="lazy"><div><h3>Full-Stack Development Intern</h3><p>Pratinik Infotech · Remote</p></div></div>
+              <p>Completed a full-stack development internship with project exposure through TaskFlow, a task-management application.</p>
+              <ul><li>Worked with React for the application interface.</li><li>Gained hands-on exposure to Express APIs and MongoDB-backed application data.</li><li>Worked with authentication, role-based access and real-time communication concepts.</li></ul>
+              <div class="project-tech"><span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span><span>WebSockets</span></div>
+            </div>
+          </article>
+          <article class="experience-item" data-reveal>
+            <div class="experience-date">SUMMER 2025</div>
+            <div class="experience-marker"><span></span></div>
+            <div class="experience-body">
+              <div class="experience-company"><img src="jiet.jpeg" alt="JIET University logo" loading="lazy"><div><h3>Android Application Development Training</h3><p>JIET Universe · On-site training</p></div></div>
+              <p>Completed in-house training focused on Android application development fundamentals using Android Studio.</p>
+              <ul><li>Created login and registration interfaces.</li><li>Practised Firebase Authentication integration.</li><li>Designed mobile layouts using XML and explored basic app lifecycle concepts.</li></ul>
+              <div class="project-tech"><span>Android Studio</span><span>Java</span><span>Firebase</span><span>XML</span></div>
+            </div>
+          </article>
         </div>
       </div>
-      <!-- Experience Item -->
-      <div class="relative mb-12">
-        <!-- Dot -->
-        <span class="absolute -left-[52px] top-3 w-5 h-5 bg-cyan-400 rounded-full border-4 border-[#0f172a]"></span>
-      <!-- Card -->
-        <div class="bg-[#1e293b] rounded-xl p-6 shadow-lg hover:scale-[1.02] transition border border-white/10">
+    </section>
 
-          <!-- Header -->
-          <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
-            <div class="flex items-center gap-4">
-              <!-- Company Logo -->
-              <img src="jiet.jpeg"
-                   alt="JIET Universe Logo"
-                   class="w-12 h-12 rounded-md bg-white p-1 object-contain">
-
-              <div>
-                <h3 class="text-xl font-semibold text-cyan-300">
-                  Android App Development Trainee
-                </h3>
-                <p class="text-sm text-gray-400">
-                  JIET Universe · Training · On-site
-                </p>
-              </div>
-            </div>
-
-            <span class="text-sm text-gray-400">
-              Summer 2025
-            </span>
-          </div>
-
-          <!-- Description -->
-          <p class="text-gray-300 mt-3 text-sm">
-          Completed in-house summer training focused on
-          <span class="text-cyan-300">Android App Development</span> using
-          <span class="text-cyan-300">Android Studio</span> and
-          <span class="text-cyan-300">Firebase</span>.
-        </p>
-
-        <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
-          <li>Built login & signup system using Firebase Authentication</li>
-          <li>Designed XML-based mobile UI layouts</li>
-          <li>Learned app lifecycle & user input validation</li>
-        </ul>
-
-          <!-- Tech Stack -->
-          <div class="mt-4 flex flex-wrap gap-2 text-xs">
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Android Studio</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Firebase</span>
-            <span class="px-3 py-1 rounded-full bg-cyan-400/10 text-cyan-300">Java</span>
-          </div>
-
-          <!-- Download Buttons
-          <div class="mt-6 flex flex-wrap gap-4">
-            <a href="/documents/offer-letter.pdf" target="_blank"
-               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📄 Offer Letter
-            </a>
-
-            <a href="/documents/experience-letter.pdf" target="_blank"
-               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              📜 Experience Letter
-            </a>
-
-            <a href="/documents/internship-certificate.pdf" target="_blank"
-               class="px-5 py-2 text-sm rounded-full border border-cyan-400 text-cyan-400 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              🏅 Completion Certificate
-            </a>
-          </div> -->
-          <!-- Experience Card 3
-      <div class="bg-[#1e293b] border border-white/10 rounded-xl p-6 hover:scale-[1.02] transition shadow-lg">
-        <div class="flex flex-col sm:flex-row sm:justify-between sm:items-center">
-          <h3 class="text-xl font-semibold text-cyan-300">
-            Hackathon & Project Experience
-          </h3>
-          <span class="text-sm text-gray-400 mt-2 sm:mt-0">
-            2024 – 2025
-          </span>
+    <section class="section" id="certifications" aria-labelledby="certifications-title">
+      <div class="section-wrap">
+        <div class="section-heading section-heading-row" data-reveal>
+          <div><p class="eyebrow">06 / CONTINUOUS LEARNING</p><h2 id="certifications-title">Certifications<span class="accent-dot">.</span></h2></div>
+          <p class="section-aside">Learning that extends<br>beyond the classroom.</p>
         </div>
+        <div class="cert-grid">
+          <article class="cert-card" data-reveal>
+            <div class="cert-top"><span class="cert-symbol">01</span><span class="cert-type">CERTIFICATE</span></div>
+            <h3>Android Application Development</h3>
+            <p class="cert-issuer">JIET University · Jodhpur</p>
+            <p>Training in Android fundamentals, application interfaces and Firebase integration.</p>
+            <div class="cert-actions"><button class="text-link cert-view" type="button" data-certificate="android_cert.png" data-title="Android Application Development">View certificate <span>↗</span></button><a class="text-link" href="android_cert.png" download>Download <span>↓</span></a></div>
+          </article>
+          <article class="cert-card" data-reveal>
+            <div class="cert-top"><span class="cert-symbol">02</span><span class="cert-type">CERTIFICATE</span></div>
+            <h3>Emotional Intelligence</h3>
+            <p class="cert-issuer">NPTEL · IIT Kharagpur</p>
+            <p>Coursework focused on emotional awareness, interpersonal understanding and applying emotional intelligence.</p>
+            <div class="cert-actions"><button class="text-link cert-view" type="button" data-certificate="emotional_intelligence_Certificate.png" data-title="Emotional Intelligence — NPTEL, IIT Kharagpur">View certificate <span>↗</span></button><a class="text-link" href="emotional_intelligence_Certificate.png" download>Download <span>↓</span></a></div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        <p class="text-gray-300 mt-3 text-sm">
-          Participated in hackathons and ideathons, working on
-          <span class="text-cyan-300">AI</span>,
-          <span class="text-cyan-300">IoT</span> and
-          <span class="text-cyan-300">Web-based</span> problem-solving projects.
-        </p>
+    <section class="section journey-section" id="journey" aria-labelledby="journey-title">
+      <div class="section-wrap">
+        <div class="section-heading" data-reveal><p class="eyebrow">07 / PROGRESS OVER TIME</p><h2 id="journey-title">My journey so far<span class="accent-dot">.</span></h2></div>
+        <div class="journey-track">
+          <article class="journey-item" data-reveal><span class="journey-year">2024</span><span class="journey-point"></span><div><h3>Started B.Tech in CSE</h3><p>Began my undergraduate journey at JIET University, building a foundation in computer science.</p></div></article>
+          <article class="journey-item" data-reveal><span class="journey-year">2025</span><span class="journey-point"></span><div><h3>Android development training</h3><p>Explored Android Studio, Java, XML layouts and Firebase Authentication through in-house training.</p></div></article>
+          <article class="journey-item" data-reveal><span class="journey-year">2025—26</span><span class="journey-point"></span><div><h3>Full-stack internship</h3><p>Gained practical development exposure while working on the TaskFlow project.</p></div></article>
+          <article class="journey-item" data-reveal><span class="journey-year">2026</span><span class="journey-point"></span><div><h3>Building across software and ML</h3><p>Developed and documented projects spanning web interfaces, full-stack applications and comparative machine learning.</p></div></article>
+        </div>
+      </div>
+    </section>
 
-        <ul class="list-disc list-inside text-gray-400 text-sm mt-3 space-y-1">
-          <li>Converted ideas into functional prototypes</li>
-          <li>Worked in team-based development environments</li>
-          <li>Improved presentation & technical communication skills</li>
-        </ul>
-      </div> -->
+    <section class="contact-section" id="contact" aria-labelledby="contact-title">
+      <div class="section-wrap contact-wrap" data-reveal>
+        <div class="contact-copy"><p class="eyebrow">08 / GET IN TOUCH</p><h2 id="contact-title">Have an idea?<br><span>Let's build something meaningful.</span></h2><p>I'm open to internship opportunities, software development collaborations, technical discussions and connecting with people who enjoy building useful things.</p><a class="button button-primary" href="mailto:krishnakunaldadhich@gmail.com?subject=Hello%20Krishna">Start a conversation <span aria-hidden="true">↗</span></a></div>
+        <div class="contact-details">
+          <div class="contact-detail"><span class="contact-label">EMAIL</span><a href="mailto:krishnakunaldadhich@gmail.com">krishnakunaldadhich@gmail.com <span>↗</span></a></div>
+          <div class="contact-detail"><span class="contact-label">GITHUB</span><a href="https://github.com/krishnaKunalDadhich" target="_blank" rel="noopener noreferrer">github.com/krishnaKunalDadhich <span>↗</span></a></div>
+          <div class="contact-detail"><span class="contact-label">LINKEDIN</span><a href="https://linkedin.com/in/krishnakunaldadhich" target="_blank" rel="noopener noreferrer">linkedin.com/in/krishnakunaldadhich <span>↗</span></a></div>
+          <div class="contact-location"><span class="location-dot"></span> Rajasthan, India · Open to opportunities across India</div>
+        </div>
+      </div>
+    </section>
+  </main>
 
+  <footer class="site-footer">
+    <div class="footer-main section-wrap">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark">K<span>.</span></span><span class="brand-name">Krishna Kunal Dadhich</span></a>
+      <p>Discipline Creates Destiny.</p>
+      <nav class="footer-nav" aria-label="Footer navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+      <a class="back-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+    <div class="footer-bottom section-wrap"><span>© <span id="currentYear"></span> Krishna Kunal Dadhich</span><span>Designed with clarity. Built with code.</span></div>
+  </footer>
+
+  <div class="certificate-modal" id="certificateModal" role="dialog" aria-modal="true" aria-labelledby="certificateTitle" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <div class="modal-panel">
+      <div class="modal-header"><h2 id="certificateTitle">Certificate</h2><button class="modal-close" type="button" aria-label="Close certificate preview" data-modal-close>×</button></div>
+      <img id="certificateImage" src="" alt="Certificate preview">
+      <div class="modal-footer"><a id="certificateDownload" class="button button-primary" href="" download>Download certificate <span>↓</span></a></div>
     </div>
   </div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-<section id="certificates" class="py-20 bg-[#0f172a]">
-  <div class="max-w-7xl mx-auto px-6">
-
-    <!-- Section Heading -->
-    <h2 class="text-3xl font-bold text-center text-cyan-400 mb-4">
-      Certifications
-    </h2>
-    <p class="text-center text-gray-400 mb-12">
-      Verified learning & skill development through certified programs
-    </p>
-
-    <!-- Certificates Grid -->
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-
-      <!-- Certificate Card -->
-      <div
-        class="bg-[#1e293b]/80 backdrop-blur border border-white/10
-               rounded-2xl p-6 shadow-lg hover:shadow-cyan-400/10
-               transition">
-
-        <div class="flex items-center gap-4 mb-4">
-          <div class="w-12 h-12 flex items-center justify-center rounded-full
-                      bg-cyan-400/10 text-cyan-400 text-xl">
-            <i class="fas fa-certificate"></i>
-          </div>
-
-          <div>
-            <h3 class="text-lg font-semibold text-white">
-              Android Application Development
-            </h3>
-            <p class="text-sm text-gray-400">
-              Jodhpur Institute of Engineering & Technology, Jodhpur
-            </p>
-          </div>
-        </div>
-
-        <p class="text-sm text-gray-400 mb-4">Hands-on experience in Android fundamentals, UI/UX design, and mobile app development practices.
-        </p>
-
-        <div class="flex flex-wrap gap-2 mb-5">
-          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Android Studio</span>
-          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Firebase</span>
-          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Java</span>
-        </div>
-
-        <div class="flex gap-3">
-          <button
-            onclick="openCertModal('android_cert.png')"
-            class="flex-1 text-center px-4 py-2 rounded-lg
-                     bg-cyan-400 text-[#020617] font-medium
-                    hover:bg-cyan-300 transition">
-                 View
-            </button>
-
-
-          <a href="android_cert.png" download
-             class="flex-1 text-center px-4 py-2 rounded-lg
-                    border border-cyan-400 text-cyan-400
-                    hover:bg-cyan-400 hover:text-[#020617] transition">
-            Download
-          </a>
-        </div>
-      </div>
-
-      <!-- Certificate Card -->
-      <div
-        class="bg-[#1e293b]/80 backdrop-blur border border-white/10
-               rounded-2xl p-6 shadow-lg hover:shadow-cyan-400/10
-               transition">
-
-        <div class="flex items-center gap-4 mb-4">
-          <div class="w-12 h-12 flex items-center justify-center rounded-full
-                      bg-cyan-400/10 text-cyan-400 text-xl">
-            <i class="fas fa-certificate"></i>
-          </div>
-
-          <div>
-            <h3 class="text-lg font-semibold text-white">Emotional Intelligence
-            </h3>
-            <p class="text-sm text-gray-400">
-              NPTEL · Indian Institute of Technology Kharagpur
-            </p>
-          </div>
-        </div>
-
-        <p class="text-sm text-gray-400 mb-4">
-          Gained practical knowledge in understanding and managing emotions, improving interpersonal skills, and enhancing emotional awareness. Focused on applying EI in real-life contexts like work, school, and personal development.
-        </p>
-
-        <div class="flex flex-wrap gap-2 mb-5">
-          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Emotional Intelligence</span>
-          <span class="px-3 py-1 text-xs rounded-full bg-white/10 text-gray-300">Interpersonal Skills</span>
-        </div>
-
-        <div class="flex gap-3">
-          <button
-            onclick="openCertModal('emotional_intelligence_Certificate.png')"
-            class="flex-1 text-center px-4 py-2 rounded-lg
-                     bg-cyan-400 text-[#020617] font-medium
-                    hover:bg-cyan-300 transition">
-                 View
-            </button>
-
-
-          <a href="emotional_intelligence_Certificate.png" download
-             class="flex-1 text-center px-4 py-2 rounded-lg
-                    border border-cyan-400 text-cyan-400
-                    hover:bg-cyan-400 hover:text-[#020617] transition">
-            Download
-          </a>
-        </div>
-      </div>
-
-      <!-- Duplicate cards for more certificates -->
-      <!-- Just change title, provider, skills, and link -->
-
-    </div>
-  </div>
-</section>
-
-<!-- Timeline
-<section id="timeline" class="py-20 bg-[#0f172a] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-    <h2 class="text-3xl font-bold text-cyan-400 mb-10 text-center">My Journey</h2>
-    <div class="relative border-l-4 border-cyan-400 pl-6 space-y-10">
-
-      <!Timeline Item -->
-      <!-- <div>
-        <span class="text-sm text-cyan-300 font-semibold">2024 – Started CSE</span>
-        <h3 class="text-lg font-bold">My Tech Journey Begins</h3>
-        <p class="text-gray-400 text-sm mt-1">
-          Enrolled in Computer Science, got my first exposure to coding with C++ and Python.
-        </p>
-      </div> -->
-      <!-- Timeline Item -->
-      <!-- <div>
-        <span class="text-sm text-cyan-300 font-semibold">2024 – Ideathon (College Level)</span>
-        <h3 class="text-lg font-bold">My Ideation Journey Begins</h3>
-        <p class="text-gray-400 text-sm mt-1">
-          Participated in my first college ideathon where I explored real-world tech problems and presented solutions through structured ideas and PPTs.
-        </p>
-      </div> -->
-
-      <!-- Timeline Item -->
-      <!-- <div>
-        <span class="text-sm text-cyan-300 font-semibold">2024 – Exploratory Project (Frontend Only)</span>
-        <h3 class="text-lg font-bold">📄 Smart Report Card Generator</h3>
-        <p class="text-gray-400 text-sm mt-1">
-          Built a frontend web app to calculate and generate student report cards based on subject marks. Implemented logic for grading, percentage, and created a downloadable marksheet using HTML, CSS, and JavaScript.
-        </p>
-      </div> -->
-      <!-- Timeline Item -->
-      <!-- <div>
-        <span class="text-sm text-cyan-300 font-semibold">2024 – First Hackathon: Rackon 6.0 </span>
-        <h3 class="text-lg font-bold">🚀 From Ideas to Execution  </h3>
-        <p class="text-gray-400 text-sm mt-1">
-          Participated in my first hackathon (Rackon 6.0), where I built a working prototype of Disaster Management System to solve Public Safety. It was my first hands-on experience turning ideas into live tech solutions.
-        </p>
-      </div> -->
-
-      <!-- Timeline Item -->
-      <!-- <div>
-        <span class="text-sm text-cyan-300 font-semibold">2025 – In-house Summer Training (JIET University)</span>
-        <h3 class="text-lg font-bold">📱 My First Android App – Firebase Login </h3>
-        <p class="text-gray-400 text-sm mt-1">
-          As part of my college’s in-house summer training, I explored <b>Android App Development</b> using <b>Android Studio</b> and <b>Firebase</b>.  
-Built my first working Android application with a login and registration <br>
-
-- Integrated <b>Firebase Authentication</b> for secure login/signup. <br>
-- Designed a clean mobile UI using XML layouts. <br>
-- Learned the basics of app lifecycle, UI components, and user input validation.
-        </p>
-      </div> -->
-
-      <!-- Timeline Item -->
-      <!-- <div>
-        <span class="text-sm text-cyan-300 font-semibold">2025 – Portfolio Live</span>
-        <h3 class="text-lg font-bold">Public Developer Identity</h3>
-        <p class="text-gray-400 text-sm mt-1">
-          Launched personal website, actively contributing to open source and hackathons.
-        </p>
-      </div>
-      </div>
-    </div>
-  </section> --> 
-
-  <!-- Contact -->
-<section id="contact" class="py-20 bg-[#0f172a] text-white">
-  <div class="container mx-auto px-6" data-aos="fade-up">
-
-    <h2 class="text-3xl font-bold text-cyan-400 mb-12 text-center">
-      Contact Me
-    </h2>
-
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
-
-      <!-- ================= LEFT: CONTACT INFO ================= -->
-      <div class="rounded-2xl p-8 shadow-xl
-bg-[#1e293b]/80 backdrop-blur
-border border-white/10">
-
-
-        <h3 class="text-2xl font-semibold text-cyan-300 mb-3">
-          Contact Info
-        </h3>
-        <p class="text-sm text-gray-400 mb-8">
-          Feel free to reach out for internships, collaborations, or any tech discussion.
-        </p>
-
-        <!-- Info -->
-        <div class="space-y-6 text-sm">
-
-          <!-- Location -->
-          <div class="flex items-start gap-4">
-            <div class="bg-cyan-400/10 text-cyan-400 p-3 rounded-full">
-              <i class="fas fa-location-dot"></i>
-            </div>
-            <div>
-              <h4 class="font-semibold">Location</h4>
-              <p class="text-gray-400">Rajasthan, India</p>
-            </div>
-          </div>
-
-          <!-- Phone -->
-          <div class="flex items-start gap-4">
-            <div class="bg-cyan-400/10 text-cyan-400 p-3 rounded-full">
-              <i class="fas fa-phone"></i>
-            </div>
-            <div>
-              <h4 class="font-semibold">Phone</h4>
-              <p class="text-gray-400">+91 80055 12882</p>
-            </div>
-          </div>
-
-          <!-- Email -->
-          <div class="flex items-start gap-4">
-            <div class="bg-cyan-400/10 text-cyan-400 p-3 rounded-full">
-              <i class="fas fa-envelope"></i>
-            </div>
-            <div>
-              <h4 class="font-semibold">Email</h4>
-              <p class="text-gray-400">krishnakunaldadhich@gmail.com</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- Socials -->
-        <div class="mt-10">
-          <h4 class="font-semibold mb-4">Connect with me</h4>
-
-          <div class="flex gap-4 text-lg">
-            <a href="https://linkedin.com/in/krishnakunaldadhich" target="_blank"
-               class="w-10 h-10 flex items-center justify-center rounded-full
-                      bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              <i class="fab fa-linkedin-in"></i>
-            </a>
-
-            <a href="https://github.com/krishnaKunalDadhich" target="_blank"
-               class="w-10 h-10 flex items-center justify-center rounded-full
-                      bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              <i class="fab fa-github"></i>
-            </a>
-            <a href="mailto:krishnakunaldadhich@gmail.com"
-   class="w-10 h-10 flex items-center justify-center rounded-full
-          bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition"
-   title="Email Me">
-  <i class="fas fa-envelope"></i>
-</a>
-
-            <a href="https://instagram.com/krishnakunaldadhich/" target="_blank"
-               class="w-10 h-10 flex items-center justify-center rounded-full
-                      bg-white/10 hover:bg-cyan-400 hover:text-[#0f172a] transition">
-              <i class="fab fa-instagram"></i>
-            </a>
-
-            <!-- WhatsApp -->
-            <a href="https://wa.me/918005512882" target="_blank"
-               class="w-10 h-10 flex items-center justify-center rounded-full
-                      bg-white/10 hover:bg-cyan-400 hover:text-white transition">
-              <i class="fab fa-whatsapp"></i>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- ================= RIGHT: CONTACT FORM ================= -->
-      <div
-        class="rounded-2xl p-8 shadow-xl
-               bg-[#1e293b]/80 backdrop-blur
-               border border-white/10">
-
-        <h3 class="text-2xl font-semibold text-cyan-300 mb-2">
-          Get In Touch
-        </h3>
-        <p class="text-sm text-gray-400 mb-6">
-          Drop a message and I’ll get back to you soon.
-        </p>
-
-        <form action="https://formspree.io/f/mqabrgrv" method="POST" class="space-y-5">
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <input type="text" name="name" required placeholder="Your Name"
-              class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
-                     border border-white/10 text-white
-                     focus:outline-none focus:ring-2 focus:ring-cyan-400">
-
-            <input type="email" name="email" required placeholder="Your Email"
-              class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
-                     border border-white/10 text-white
-                     focus:outline-none focus:ring-2 focus:ring-cyan-400">
-          </div>
-
-          <input type="text" name="subject" placeholder="Subject"
-            class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
-                   border border-white/10 text-white
-                   focus:outline-none focus:ring-2 focus:ring-cyan-400">
-
-          <textarea name="message" rows="5" required placeholder="Your Message"
-            class="w-full px-4 py-3 rounded-lg bg-[#0f172a]
-                   border border-white/10 text-white
-                   focus:outline-none focus:ring-2 focus:ring-cyan-400"></textarea>
-
-          <button type="submit"
-            class="bg-cyan-400 text-[#0f172a] font-semibold
-                   px-8 py-3 rounded-full
-                   hover:bg-cyan-300 transition">
-            Send Message
-          </button>
-
-        </form>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-
-  <!-- Footer -->
-  <footer class="bg-[#020617] border-t border-white/10 py-6 mt-20">
-  <div class="max-w-6xl mx-auto px-6 text-center">
-
-    <p class="text-sm text-gray-400">
-      © <span id="year"></span>
-      <a href="#hero"
-         class="text-cyan-400 hover:underline transition">
-        Krishna Kunal Dadhich
-      </a>.
-      All rights reserved.
-    </p>
-
-    <p class="text-xs text-gray-500 mt-2">
-      Designed & built with passion using modern web technologies.
-    </p>
-
-  </div>
-</footer>
-
-
-  <!-- External Libraries -->
-<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
-<link rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-
-<!-- Main Script -->
-<script>
-  document.addEventListener("DOMContentLoaded", () => {
-
-    /* ================= AOS ================= */
-    AOS.init({ once: true });
-    window.addEventListener("load", AOS.refresh);
-
-    /* ===== Typing Effect ===== */
-    const words = ["Frontend", "AI", "IoT"];
-    const typingElement = document.getElementById("typingText");
-
-    let wordIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
-
-    function typeEffect() {
-      const currentWord = words[wordIndex];
-
-      if (!isDeleting) {
-        typingElement.textContent =
-          currentWord.substring(0, charIndex + 1);
-        charIndex++;
-      } else {
-        typingElement.textContent =
-          currentWord.substring(0, charIndex - 1);
-        charIndex--;
-      }
-
-      if (charIndex === currentWord.length + 1) {
-        isDeleting = true;
-        setTimeout(typeEffect, 1200);
-        return;
-      }
-
-      if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        wordIndex = (wordIndex + 1) % words.length;
-      }
-
-      setTimeout(typeEffect, isDeleting ? 70 : 120);
-    }
-
-    if (typingElement) typeEffect();
-    /* ============ Mobile Menu Toggle ============ */
-    const menuBtn = document.getElementById("menuBtn");
-    const mobileMenu = document.getElementById("mobileMenu");
-
-    if (menuBtn && mobileMenu) {
-      menuBtn.addEventListener("click", () => {
-        mobileMenu.classList.toggle("hidden");
-      });
-
-      // Close menu when any link is clicked
-      document.querySelectorAll("#mobileMenu a").forEach(link => {
-        link.addEventListener("click", () => {
-          mobileMenu.classList.add("hidden");
-        });
-      });
-    }
-
-    /* ============ Footer Year ============ */
-    const yearEl = document.getElementById("year");
-    if (yearEl) {
-      yearEl.textContent = new Date().getFullYear();
-    }
-  });
-</script>
-
-<!-- Scroll To Top Button -->
-<button onclick="window.scrollTo({ top: 0, behavior: 'smooth' });"
-  class="fixed bottom-5 right-5 bg-cyan-400 text-[#0f172a]
-         p-3 rounded-full shadow-md hover:bg-cyan-300
-         transition z-50"
-  aria-label="Scroll to top">
-  ↑
-</button>
-<!-- Certificate Preview Modal -->
-<div id="certModal"
-     class="fixed inset-0 bg-black/70 backdrop-blur
-            hidden items-center justify-center z-50">
-
-  <div class="bg-[#020617] border border-white/10 rounded-2xl
-              max-w-3xl w-[90%] p-6 relative shadow-xl">
-
-    <!-- Close Button -->
-    <button onclick="closeCertModal()"
-            class="absolute top-4 right-4 text-gray-400
-                   hover:text-cyan-400 text-xl">
-      ✕
-    </button>
-
-    <!-- Certificate Image -->
-    <img id="certImage"
-         src=""
-         alt="Certificate Preview"
-         class="w-full rounded-xl border border-white/10">
-
-    <!-- Download Button -->
-    <div class="text-center mt-6">
-      <a id="certDownload"
-         href=""
-         download
-         class="inline-block px-6 py-3 rounded-full
-                bg-cyan-400 text-[#020617] font-semibold
-                hover:bg-cyan-300 transition">
-        Download Certificate
-      </a>
-    </div>
-
-  </div>
-</div>
-<script>
-  function openCertModal(imageSrc) {
-    const modal = document.getElementById("certModal");
-    const image = document.getElementById("certImage");
-    const download = document.getElementById("certDownload");
-
-    image.src = imageSrc;
-    download.href = imageSrc;
-
-    modal.classList.remove("hidden");
-    modal.classList.add("flex");
-    document.body.style.overflow = "hidden";
-  }
-
-  function closeCertModal() {
-    const modal = document.getElementById("certModal");
-    modal.classList.add("hidden");
-    modal.classList.remove("flex");
-    document.body.style.overflow = "auto";
-  }
-
-  // Close on background click
-  document.getElementById("certModal").addEventListener("click", (e) => {
-    if (e.target.id === "certModal") closeCertModal();
-  });
-</script>
-
 </body>
-
 </html>
